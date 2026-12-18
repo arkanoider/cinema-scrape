@@ -220,28 +220,26 @@ pub fn parse_showtime(s: &str, today: NaiveDate) -> Option<(NaiveDate, Vec<Strin
     Some((date, find_times(s)))
 }
 
-/// Start times of `film` on `day`, sorted and de-duplicated.
-/// An empty vector means the film is not scheduled (or we could not parse it).
-pub fn times_on(film: &Film, day: NaiveDate, today: NaiveDate) -> Vec<String> {
-    let mut times: Vec<String> = film
+/// All the showtimes of `film`, grouped by day: `(date, sorted start times)`,
+/// sorted by date. Strings without a recognisable date are skipped.
+/// `today` is the scrape date, used to guess missing months/years.
+pub fn shows_by_day(film: &Film, today: NaiveDate) -> Vec<(NaiveDate, Vec<String>)> {
+    let mut days: std::collections::BTreeMap<NaiveDate, Vec<String>> = Default::default();
+    for (date, times) in film
         .showtimes
         .iter()
         .flatten()
         .filter_map(|s| parse_showtime(s, today))
-        .filter(|(d, _)| *d == day)
-        .flat_map(|(_, t)| t)
-        .collect();
-    times.sort();
-    times.dedup();
-    times
-}
-
-/// True if at least one showtime of the film has a recognisable date.
-pub fn has_dated_showtimes(film: &Film, today: NaiveDate) -> bool {
-    film.showtimes
-        .iter()
-        .flatten()
-        .any(|s| parse_showtime(s, today).is_some())
+    {
+        days.entry(date).or_default().extend(times);
+    }
+    days.into_iter()
+        .map(|(date, mut times)| {
+            times.sort();
+            times.dedup();
+            (date, times)
+        })
+        .collect()
 }
 
 #[cfg(test)]
@@ -324,6 +322,36 @@ mod tests {
     #[test]
     fn no_date() {
         assert_eq!(p("ore 20:00"), None);
+    }
+
+    #[test]
+    fn grouped_by_day() {
+        let film = Film {
+            title: "x".into(),
+            url: "x".into(),
+            poster_url: None,
+            cast: None,
+            release_date: None,
+            running_time: None,
+            synopsis: None,
+            showtimes: Some(vec![
+                "18 Ven 21:00".into(),
+                "17 Gio 19:00".into(),
+                "17 Gio 16:00".into(),
+                "17 Gio 16:00".into(),
+                "ore 20:00".into(),
+            ]),
+        };
+        assert_eq!(
+            shows_by_day(&film, d(2026, 12, 17)),
+            vec![
+                (
+                    d(2026, 12, 17),
+                    vec!["16:00".to_string(), "19:00".to_string()]
+                ),
+                (d(2026, 12, 18), vec!["21:00".to_string()]),
+            ]
+        );
     }
 
     #[test]

@@ -1,0 +1,13 @@
+# Cloudflare Worker for the Telegram bot. Deployed by .github/workflows/deploy-bot.yml.
+name = "cinema-bot"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+DATA_URL = "https://raw.githubusercontent.com/arkanoider/cinema-scrape/main/docs/data/cinemas.json"
+
+# TELEGRAM_TOKEN and WEBHOOK_SECRET are secrets: set them in the Cloudflare
+# dashboard (Settings → Variables and Secrets), never here.
+
+[observability]
+enabled = true

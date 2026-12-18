@@ -2,8 +2,6 @@
 name = "cinema-scrape"
 version = "0.1.0"
 edition = "2024"
-# `cargo run` runs the scraper; the bot is `cargo run --features bot --bin bot`
-default-run = "cinema-scrape"
 
 [dependencies]
 reqwest = { version = "0.12", features = ["json", "rustls-tls", "cookies"] }
@@ -17,15 +15,3 @@ rss = "2.0"
 chrono = { version = "0.4", features = ["clock"] }
 clap = { version = "4", features = ["derive"] }
 
-# Telegram bot: only compiled with `--features bot`
-teloxide = { version = "0.17", optional = true, default-features = false, features = ["rustls", "ctrlc_handler"] }
-log = { version = "0.4", optional = true }
-env_logger = { version = "0.11", optional = true }
-
-[features]
-bot = ["dep:teloxide", "dep:log", "dep:env_logger"]
-
-[[bin]]
-name = "bot"
-path = "src/bin/bot.rs"
-required-features = ["bot"]

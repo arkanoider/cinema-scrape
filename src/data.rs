@@ -5,6 +5,7 @@
 //! This module defines that JSON format and the helpers to read/write it.
 
 use crate::Film;
+use crate::schedule;
 use serde::{Deserialize, Serialize};
 use std::path::Path;
 
@@ -20,7 +21,27 @@ pub struct Cinema {
     pub province: String,
     /// When this cinema was last scraped (RFC 3339).
     pub updated_at: String,
-    pub films: Vec<Film>,
+    pub films: Vec<ExportFilm>,
+}
+
+/// A film as exported: all the scraped fields, plus `shows`, the showtimes
+/// already interpreted by [`schedule`] (so clients don't have to parse the
+/// free-text `showtimes` themselves).
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ExportFilm {
+    #[serde(flatten)]
+    pub film: Film,
+    /// One entry per day, sorted by date. Empty if no date could be recognised.
+    #[serde(default)]
+    pub shows: Vec<DayShows>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+pub struct DayShows {
+    /// "YYYY-MM-DD"
+    pub date: String,
+    /// Start times "HH:MM" (24h), sorted. May be empty if only the day is known.
+    pub times: Vec<String>,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -61,28 +82,6 @@ impl CinemaData {
         std::fs::write(path, serde_json::to_string_pretty(self)?)?;
         Ok(())
     }
-
-    /// Sorted, de-duplicated list of provinces.
-    pub fn provinces(&self) -> Vec<String> {
-        let mut p: Vec<String> = self.cinemas.iter().map(|c| c.province.clone()).collect();
-        p.sort();
-        p.dedup();
-        p
-    }
-
-    pub fn cinemas_in(&self, province: &str) -> Vec<&Cinema> {
-        let mut c: Vec<&Cinema> = self
-            .cinemas
-            .iter()
-            .filter(|c| c.province == province)
-            .collect();
-        c.sort_by(|a, b| a.name.cmp(&b.name));
-        c
-    }
-
-    pub fn cinema(&self, id: &str) -> Option<&Cinema> {
-        self.cinemas.iter().find(|c| c.id == id)
-    }
 }
 
 /// Helper used by `main.rs`: builds a [`Cinema`] stamped with the current time.
@@ -92,6 +91,20 @@ pub fn cinema(id: &str, name: &str, province: &str, films: &[Film]) -> Cinema {
         name: name.to_string(),
         province: province.to_string(),
         updated_at: chrono::Local::now().to_rfc3339(),
-        films: films.to_vec(),
+        films: films.iter().map(export_film).collect(),
+    }
+}
+
+fn export_film(film: &Film) -> ExportFilm {
+    let today = chrono::Local::now().date_naive();
+    ExportFilm {
+        film: film.clone(),
+        shows: schedule::shows_by_day(film, today)
+            .into_iter()
+            .map(|(date, times)| DayShows {
+                date: date.format("%Y-%m-%d").to_string(),
+                times,
+            })
+            .collect(),
     }
 }
