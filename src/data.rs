@@ -71,6 +71,11 @@ impl CinemaData {
         }
     }
 
+    /// Remove a cinema (matched by `id`), if present.
+    pub fn remove(&mut self, id: &str) {
+        self.cinemas.retain(|c| c.id != id);
+    }
+
     pub fn save(&mut self, path: impl AsRef<Path>) -> Result<(), Box<dyn std::error::Error>> {
         let path = path.as_ref();
         if let Some(dir) = path.parent() {
