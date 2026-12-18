@@ -4,6 +4,7 @@ use serde::{Deserialize, Serialize};
 
 pub mod data;
 pub mod schedule;
+pub mod tickets18;
 
 /// Common film data structure that all scrapers should produce
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -17,6 +18,19 @@ pub struct Film {
     pub synopsis: Option<String>,
     /// Showtimes as "Lunedì 9 Febbraio ore 17:15", "Martedì 10 Febbraio ore 19:10", etc.
     pub showtimes: Option<Vec<String>>,
+}
+
+/// True if `s` contains a numeric date "dd/mm/yyyy" (any year), e.g.
+/// "Venerdì 18/12/2026". Used by the 18tickets scrapers to spot date lines.
+pub fn has_numeric_date(s: &str) -> bool {
+    s.split(|c: char| c.is_whitespace() || c == ',').any(|tok| {
+        let parts: Vec<&str> = tok.split('/').collect();
+        parts.len() == 3
+            && (1..=2).contains(&parts[0].len())
+            && (1..=2).contains(&parts[1].len())
+            && parts[2].len() == 4
+            && parts.iter().all(|p| p.chars().all(|c| c.is_ascii_digit()))
+    })
 }
 
 /// Trait that all cinema scrapers must implement
@@ -156,4 +170,19 @@ pub fn generate_rss_merged(
     let mut buf = Vec::new();
     channel.write_to(&mut buf)?;
     Ok(String::from_utf8(buf)?)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::has_numeric_date;
+
+    #[test]
+    fn numeric_date_any_year() {
+        assert!(has_numeric_date("Venerdì 18/12/2026"));
+        assert!(has_numeric_date("Venerdì 01/01/2027"));
+        assert!(has_numeric_date("Sabato 2/1/2027"));
+        assert!(!has_numeric_date("2026"));
+        assert!(!has_numeric_date("1/2"));
+        assert!(!has_numeric_date("Sala 3/A"));
+    }
 }

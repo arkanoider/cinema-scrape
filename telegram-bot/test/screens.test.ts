@@ -9,6 +9,8 @@ import {
   todayInRome,
 } from "../src/screens.ts";
 
+const oneFilm = { title: "Film", url: "https://example.org/f", shows: [] };
+
 const data: CinemaData = {
   generated_at: "2026-12-18T08:00:00+01:00",
   cinemas: [
@@ -35,8 +37,11 @@ const data: CinemaData = {
         { title: "No dates", url: "https://example.org/nodates", shows: [] },
       ],
     },
-    { id: "edera", name: "Edera", province: "Treviso", updated_at: "", films: [] },
-    { id: "astra", name: "Astra", province: "Padova", updated_at: "", films: [] },
+    { id: "edera", name: "Edera", province: "Treviso", updated_at: "", films: [oneFilm] },
+    { id: "astra", name: "Astra", province: "Padova", updated_at: "", films: [oneFilm] },
+    // No films (scraper found nothing): hidden, and so is a province with only such cinemas.
+    { id: "empty", name: "Empty", province: "Padova", updated_at: "", films: [] },
+    { id: "berlinale", name: "Berlinale", province: "Berlino", updated_at: "", films: [] },
   ],
 };
 
