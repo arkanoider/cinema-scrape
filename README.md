@@ -35,7 +35,7 @@ See [FEEDS.md](FEEDS.md) for full feed URLs and setup instructions.
 
 ## Telegram bot
 
-The scraper also writes `docs/data/cinemas.json` (cinemas grouped by province, with films and showtimes). A Telegram bot reads it and lets users pick **province → cinema → today's films**. See [docs/TELEGRAM_BOT.md](docs/TELEGRAM_BOT.md) (in Italian) for setup.
+The scraper also writes `docs/data/cinemas.json` (cinemas grouped by province, with films and showtimes already parsed into dates and times). A Telegram bot running on **Cloudflare Workers** (`telegram-bot/`, deployed by GitHub Actions) reads it and lets users pick **province → cinema → today's films**. See [docs/TELEGRAM_BOT.md](docs/TELEGRAM_BOT.md) (in Italian) for setup.
 
 ## Tech stack
 
