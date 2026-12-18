@@ -84,8 +84,14 @@ export function italianDate(date: string): string {
   return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`;
 }
 
+/** Cinemas with at least one film: the others (scraper found nothing) are hidden. */
+function visibleCinemas(data: CinemaData): Cinema[] {
+  return data.cinemas.filter((c) => c.films.length > 0);
+}
+
+/** Provinces with at least one visible cinema. */
 function provinces(data: CinemaData): string[] {
-  return [...new Set(data.cinemas.map((c) => c.province))].sort((a, b) => a.localeCompare(b, "it"));
+  return [...new Set(visibleCinemas(data).map((c) => c.province))].sort((a, b) => a.localeCompare(b, "it"));
 }
 
 export function provincesScreen(data: CinemaData): Screen {
@@ -96,7 +102,7 @@ export function provincesScreen(data: CinemaData): Screen {
 }
 
 export function cinemasScreen(data: CinemaData, province: string): Screen {
-  const cinemas = data.cinemas
+  const cinemas = visibleCinemas(data)
     .filter((c) => c.province === province)
     .sort((a, b) => a.name.localeCompare(b.name, "it"));
   return {
