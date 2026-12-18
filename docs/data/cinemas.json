@@ -1,220 +1,19 @@
 {
-  "generated_at": "2026-12-18T20:59:55.133258990+01:00",
+  "generated_at": "2026-12-18T21:40:51.697088415+01:00",
   "cinemas": [
     {
       "id": "berlinale",
       "name": "Berlinale",
       "province": "Berlino",
-      "updated_at": "2026-12-18T20:59:41.589184984+01:00",
+      "updated_at": "2026-12-18T21:40:38.131704866+01:00",
       "films": []
     },
     {
       "id": "new-beverly",
       "name": "The New Beverly Cinema",
       "province": "Los Angeles",
-      "updated_at": "2026-12-18T20:59:54.493976509+01:00",
+      "updated_at": "2026-12-18T21:40:50.974804372+01:00",
       "films": [
-        {
-          "title": "Gremlins 2: The New Batch",
-          "url": "https://thenewbev.com/program/december-27-gremlins-2-family-matinee",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2023/10/Gremlins-2-featured.jpg",
-          "cast": "Director: Joe Dante | Writer: Written by Charlie Haas based on characters created by Chris Columbus | Starring: Zach Galligan, Phoebe Cates, John Glover, Robert Prosky,  Robert Picardo, Christopher Lee, Haviland Morris, Dick Miller | Year: 1990 | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 109,
-          "synopsis": "The most hellzapoppin’, gonzorific, take-no-prisoners gizmopalooza ever unleashed! Joe Dante’s little monster masterpiece multiplies the madness, moving the mayhem to the big city as the mischievous munchies overrun a state-of-the-art new building. Featuring great cameos and gags galore, plus gloriously outlandish practical effects designed by the great Rick Baker, Gremlins 2: The New Batch is pure anarchic energy exploding on screen and one of the most unconventional studio pictures ever.\n\n“This uninhibited and uproarious monster bash, directed by Joe Dante, is more quick-witted and ironic than the original; it sets forth a savvy, slaphappy agenda before the opening credits and follows it straight through to the end, and even beyond.” – Michael Sragow, New Yorker\n\n“ Gremlins 2: The New Batch speaks to the gleeful hell-raising monster in each of us, and it speaks with much more verve, cleverness and good humor than the film on which it is based. Add this to the very short list of sequels that neatly surpass their predecessors.” – Janet Maslin, The New York Times",
-          "showtimes": [
-            "Sun December 27 - 2:00 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-27",
-              "times": [
-                "14:00"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-24-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Thu December 24 - 7:00 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-24",
-              "times": [
-                "19:00"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-18-the-further-mis-adventures-of-cliff-booth-2",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Fri December 18 - 7:00 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "19:00"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Muppet Christmas Carol",
-          "url": "https://thenewbev.com/program/december-20-the-muppet-christmas-carol-family-matinee",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2017/11/muppet-christmas-featured.jpg",
-          "cast": "Director: Brian Henson | Writer: Screenplay by Jerry Juhl based on A Christmas Carol by Charles Dickens | Starring: Michael Caine, Dave Goelz, Steve Whitmire, Jerry Nelson, Frank Oz | Year: 1992 | Country: USA/UK | Format: 35mm",
-          "release_date": null,
-          "running_time": 86,
-          "synopsis": "While our allotment of advance tickets has sold out online, some additional tickets will be available to purchase at the theater on a first come, first served basis on the day of the show. Box office & doors open roughly one hour before showtime. For screenings that have sold out online, in-person ticket purchases are limited to 2 tickets per person.\n\nRevisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he’s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.\n\n“A lively kiddie version of the Dickens tale” – Janet Maslin, The New York Times",
-          "showtimes": [
-            "Sun December 20 - 2:00 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-20",
-              "times": [
-                "14:00"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Wed December 23 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-23",
-              "times": [
-                "19:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-28-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Mon December 28 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-28",
-              "times": [
-                "19:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Hateful Eight (Multiplex Version)",
-          "url": "https://thenewbev.com/program/december-18-the-hateful-eight-midnight-show",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2017/03/hateful-eight-featured2.jpg",
-          "cast": "Director: Quentin Tarantino | Writer: Quentin Tarantino | Starring: Samuel L. Jackson, Kurt Russell, Jennifer Jason Leigh, Walton Goggins, Demián Bichir, Tim Roth, Michael Madsen and Bruce Dern | Year: 2015 | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 168,
-          "synopsis": "During a deadly snowstorm, a bounty hunter (Kurt Russell) rushes to bring his fugitive (Jennifer Jason Leigh) to justice. But losing their lead on the blizzard, they must seek refuge at Minnie’s Haberdashery where the mysterious strangers inside may not be who they seem. Written & directed by Quentin Tarantino and co-starring a stunning ensemble of QT favorites and pitch-perfect additions to his troupe: Samuel L. Jackson, Walton Goggins, Demián Bichir, Tim Roth, Michael Madsen and Bruce Dern round out The Hateful Eight .\n\n“The movie absolutely delivers on the sheer moment-to-moment pleasures fans have come to expect, from dynamite dialogue to powder-keg confrontations.” – Peter Debruge, Variety\n\n“An almost three-hour film that never drags, that is enjoyable from beginning to end.” – Mick LaSalle, San Francisco Chronicle",
-          "showtimes": [
-            "Fri December 18 - 11:59 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "23:59"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-20-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Sun December 20 - 6:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-20",
-              "times": [
-                "18:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Duck Soup       / The Cocoanuts",
-          "url": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Duck-Soup-featured.jpg",
-          "cast": "Director: Leo McCarey | Starring: The Marx Brothers | Year: 1933 | Country: USA | Format: 35mm | Director: Robert Florey, Joseph Santley | Starring: The Marx Brothers, Oscar Shaw, Mary Eaton | Year: 1929 | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 92,
-          "synopsis": "Enjoy a bowl of Duck Soup , hilariously served by the genius of The Marx Brothers – Groucho, Harpo, Chico, and Zeppo. Grouch plays Rufus T. Firefly, who at the behest of the wealthy widow Mrs. Gloria Tisdale (Margaret Dumont), becomes the leader of Freedonia, a country that is about to be taken over by neighboring Sylvania and its scheming Ambassador. There are plenty of quotable one liners and delightfully choreographed physical gags when spies Chicolini (Chico) and Pinky (Harpo) are sent over to spy on Firefly – “You know this means war!” Groucho relishes in the absurdity of it all, and you’ll recognize The Marx Brothers’ vaudevillian influences in countless comedies such as Bananas , Blazing Saddles , Airplane! and Monty Python’s Flying Circus, to name a few. Duck Soup features the famous “mirrorscene” and the dizzying exchange of hats between Chico and Harpo with Edgar Kennedy victimized as a Lemonade Stand vendor, but the key ingredient in Soup , is its political satire, putting it in the rarefied air of The Great Dictator and Dr. Strangelove .\n\n“The Marx Brothers in their greatest movie.” – Pauline Kael, The New Yorker\n\nThe Marx Brothers in their first full-length feature film! The brothers bring their blockbuster Broadway smash to the big screen with the troupe’s trademark fast-talking comedy chaos interspersed with various song and dance scenes. During the 1920s Florida land boom, Groucho runs the Hotel de Cocoanut with his (straight man) assistant Zeppo, while Harpo & Chico arrive with empty suitcases, plus a con man and his jewel thief partner try to fleece a wealthy widow and her daughter.",
-          "showtimes": [
-            "Fri December 25 - 2:00 pm / 3:40 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-25",
-              "times": [
-                "14:00",
-                "15:40"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-29-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Tue December 29 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-29",
-              "times": [
-                "19:30"
-              ]
-            }
-          ]
-        },
         {
           "title": "The Muppet Christmas Carol",
           "url": "https://thenewbev.com/program/december-19-the-muppet-christmas-carol-family-matinee",
@@ -231,86 +30,6 @@
               "date": "2026-12-19",
               "times": [
                 "14:00"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-30-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Wed December 30 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-30",
-              "times": [
-                "19:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-21-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Mon December 21 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-21",
-              "times": [
-                "19:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-27-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Sun December 27 - 6:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-27",
-              "times": [
-                "18:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-31-the-further-mis-adventures-of-cliff-booth",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
-          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
-          "release_date": null,
-          "running_time": 141,
-          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-          "showtimes": [
-            "Thu December 31 - 7:30 pm"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-31",
-              "times": [
-                "19:30"
               ]
             }
           ]
@@ -356,21 +75,41 @@
           ]
         },
         {
-          "title": "Gremlins 2: The New Batch",
-          "url": "https://thenewbev.com/program/december-26-gremlins-2-family-matinee",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2023/10/Gremlins-2-featured.jpg",
-          "cast": "Director: Joe Dante | Writer: Written by Charlie Haas based on characters created by Chris Columbus | Starring: Zach Galligan, Phoebe Cates, John Glover, Robert Prosky,  Robert Picardo, Christopher Lee, Haviland Morris, Dick Miller | Year: 1990 | Country: USA | Format: 35mm",
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-26-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
           "release_date": null,
-          "running_time": 109,
-          "synopsis": "The most hellzapoppin’, gonzorific, take-no-prisoners gizmopalooza ever unleashed! Joe Dante’s little monster masterpiece multiplies the madness, moving the mayhem to the big city as the mischievous munchies overrun a state-of-the-art new building. Featuring great cameos and gags galore, plus gloriously outlandish practical effects designed by the great Rick Baker, Gremlins 2: The New Batch is pure anarchic energy exploding on screen and one of the most unconventional studio pictures ever.\n\n“This uninhibited and uproarious monster bash, directed by Joe Dante, is more quick-witted and ironic than the original; it sets forth a savvy, slaphappy agenda before the opening credits and follows it straight through to the end, and even beyond.” – Michael Sragow, New Yorker\n\n“ Gremlins 2: The New Batch speaks to the gleeful hell-raising monster in each of us, and it speaks with much more verve, cleverness and good humor than the film on which it is based. Add this to the very short list of sequels that neatly surpass their predecessors.” – Janet Maslin, The New York Times",
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
           "showtimes": [
-            "Sat December 26 - 2:00 pm"
+            "Sat December 26 - 7:00 pm"
           ],
           "shows": [
             {
               "date": "2026-12-26",
               "times": [
-                "14:00"
+                "19:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-31-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Thu December 31 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-31",
+              "times": [
+                "19:30"
               ]
             }
           ]
@@ -396,21 +135,41 @@
           ]
         },
         {
-          "title": "The Shining",
-          "url": "https://thenewbev.com/program/december-18-the-shining-friday-matinee-2",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Shining-featured.jpg",
-          "cast": "Director: Stanley Kubrick | Writer: Screenplay by Stanley Kubrick & Diane Johnson based upon the novel by Stephen King | Starring: Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers | Year: 1980 | Country: USA/UK | Format: 35mm",
+          "title": "Gremlins 2: The New Batch",
+          "url": "https://thenewbev.com/program/december-27-gremlins-2-family-matinee",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2023/10/Gremlins-2-featured.jpg",
+          "cast": "Director: Joe Dante | Writer: Written by Charlie Haas based on characters created by Chris Columbus | Starring: Zach Galligan, Phoebe Cates, John Glover, Robert Prosky,  Robert Picardo, Christopher Lee, Haviland Morris, Dick Miller | Year: 1990 | Country: USA | Format: 35mm",
           "release_date": null,
-          "running_time": 144,
-          "synopsis": "All work and no play makes Jack a dull boy. Stanley Kubrick’s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son’s disturbing visions intensify, sanity will erode, and the gigantic lodge’s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema’s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.\n\n“Stanley Kubrick’s cold and frightening The Shining challenges us to decide: Who is the reliable observer? Whose idea of events can we trust? … It is this elusive open-endedness that makes Kubrick’s film so strangely disturbing.” – Roger Ebert\n\n“Kubrick made a majestically terrifying movie, where what you don’t see or comprehend shadows every move the characters make.” – Martin Scorsese",
+          "running_time": 109,
+          "synopsis": "The most hellzapoppin’, gonzorific, take-no-prisoners gizmopalooza ever unleashed! Joe Dante’s little monster masterpiece multiplies the madness, moving the mayhem to the big city as the mischievous munchies overrun a state-of-the-art new building. Featuring great cameos and gags galore, plus gloriously outlandish practical effects designed by the great Rick Baker, Gremlins 2: The New Batch is pure anarchic energy exploding on screen and one of the most unconventional studio pictures ever.\n\n“This uninhibited and uproarious monster bash, directed by Joe Dante, is more quick-witted and ironic than the original; it sets forth a savvy, slaphappy agenda before the opening credits and follows it straight through to the end, and even beyond.” – Michael Sragow, New Yorker\n\n“ Gremlins 2: The New Batch speaks to the gleeful hell-raising monster in each of us, and it speaks with much more verve, cleverness and good humor than the film on which it is based. Add this to the very short list of sequels that neatly surpass their predecessors.” – Janet Maslin, The New York Times",
           "showtimes": [
-            "Fri December 18 - 2:00 pm"
+            "Sun December 27 - 2:00 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-27",
+              "times": [
+                "14:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-18-the-further-mis-adventures-of-cliff-booth-2",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Fri December 18 - 7:00 pm"
           ],
           "shows": [
             {
               "date": "2026-12-18",
               "times": [
-                "14:00"
+                "19:00"
               ]
             }
           ]
@@ -436,21 +195,61 @@
           ]
         },
         {
-          "title": "The Shining",
-          "url": "https://thenewbev.com/program/december-19-the-shining-midnight-show",
-          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Shining-featured.jpg",
-          "cast": "Director: Stanley Kubrick | Writer: Screenplay by Stanley Kubrick & Diane Johnson based upon the novel by Stephen King | Starring: Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers | Year: 1980 | Country: USA/UK | Format: 35mm",
+          "title": "The Muppet Christmas Carol",
+          "url": "https://thenewbev.com/program/december-20-the-muppet-christmas-carol-family-matinee",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2017/11/muppet-christmas-featured.jpg",
+          "cast": "Director: Brian Henson | Writer: Screenplay by Jerry Juhl based on A Christmas Carol by Charles Dickens | Starring: Michael Caine, Dave Goelz, Steve Whitmire, Jerry Nelson, Frank Oz | Year: 1992 | Country: USA/UK | Format: 35mm",
           "release_date": null,
-          "running_time": 144,
-          "synopsis": "All work and no play makes Jack a dull boy. Stanley Kubrick’s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son’s disturbing visions intensify, sanity will erode, and the gigantic lodge’s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema’s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.\n\n“Stanley Kubrick’s cold and frightening The Shining challenges us to decide: Who is the reliable observer? Whose idea of events can we trust? … It is this elusive open-endedness that makes Kubrick’s film so strangely disturbing.” – Roger Ebert\n\n“Kubrick made a majestically terrifying movie, where what you don’t see or comprehend shadows every move the characters make.” – Martin Scorsese",
+          "running_time": 86,
+          "synopsis": "While our allotment of advance tickets has sold out online, some additional tickets will be available to purchase at the theater on a first come, first served basis on the day of the show. Box office & doors open roughly one hour before showtime. For screenings that have sold out online, in-person ticket purchases are limited to 2 tickets per person.\n\nRevisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he’s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.\n\n“A lively kiddie version of the Dickens tale” – Janet Maslin, The New York Times",
           "showtimes": [
-            "Sat December 19 - 11:59 pm"
+            "Sun December 20 - 2:00 pm"
           ],
           "shows": [
             {
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "times": [
-                "23:59"
+                "14:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-20-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Sun December 20 - 6:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-20",
+              "times": [
+                "18:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Wed December 23 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-23",
+              "times": [
+                "19:30"
               ]
             }
           ]
@@ -477,20 +276,221 @@
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
-          "url": "https://thenewbev.com/program/december-26-the-further-mis-adventures-of-cliff-booth",
+          "url": "https://thenewbev.com/program/december-27-the-further-mis-adventures-of-cliff-booth",
           "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
           "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
           "release_date": null,
           "running_time": 141,
           "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
           "showtimes": [
-            "Sat December 26 - 7:00 pm"
+            "Sun December 27 - 6:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-27",
+              "times": [
+                "18:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-29-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Tue December 29 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-29",
+              "times": [
+                "19:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-21-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Mon December 21 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-21",
+              "times": [
+                "19:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-24-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Thu December 24 - 7:00 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-24",
+              "times": [
+                "19:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-30-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Wed December 30 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-30",
+              "times": [
+                "19:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Duck Soup       / The Cocoanuts",
+          "url": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Duck-Soup-featured.jpg",
+          "cast": "Director: Leo McCarey | Starring: The Marx Brothers | Year: 1933 | Country: USA | Format: 35mm | Director: Robert Florey, Joseph Santley | Starring: The Marx Brothers, Oscar Shaw, Mary Eaton | Year: 1929 | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 92,
+          "synopsis": "Enjoy a bowl of Duck Soup , hilariously served by the genius of The Marx Brothers – Groucho, Harpo, Chico, and Zeppo. Grouch plays Rufus T. Firefly, who at the behest of the wealthy widow Mrs. Gloria Tisdale (Margaret Dumont), becomes the leader of Freedonia, a country that is about to be taken over by neighboring Sylvania and its scheming Ambassador. There are plenty of quotable one liners and delightfully choreographed physical gags when spies Chicolini (Chico) and Pinky (Harpo) are sent over to spy on Firefly – “You know this means war!” Groucho relishes in the absurdity of it all, and you’ll recognize The Marx Brothers’ vaudevillian influences in countless comedies such as Bananas , Blazing Saddles , Airplane! and Monty Python’s Flying Circus, to name a few. Duck Soup features the famous “mirrorscene” and the dizzying exchange of hats between Chico and Harpo with Edgar Kennedy victimized as a Lemonade Stand vendor, but the key ingredient in Soup , is its political satire, putting it in the rarefied air of The Great Dictator and Dr. Strangelove .\n\n“The Marx Brothers in their greatest movie.” – Pauline Kael, The New Yorker\n\nThe Marx Brothers in their first full-length feature film! The brothers bring their blockbuster Broadway smash to the big screen with the troupe’s trademark fast-talking comedy chaos interspersed with various song and dance scenes. During the 1920s Florida land boom, Groucho runs the Hotel de Cocoanut with his (straight man) assistant Zeppo, while Harpo & Chico arrive with empty suitcases, plus a con man and his jewel thief partner try to fleece a wealthy widow and her daughter.",
+          "showtimes": [
+            "Fri December 25 - 2:00 pm / 3:40 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "14:00",
+                "15:40"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gremlins 2: The New Batch",
+          "url": "https://thenewbev.com/program/december-26-gremlins-2-family-matinee",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2023/10/Gremlins-2-featured.jpg",
+          "cast": "Director: Joe Dante | Writer: Written by Charlie Haas based on characters created by Chris Columbus | Starring: Zach Galligan, Phoebe Cates, John Glover, Robert Prosky,  Robert Picardo, Christopher Lee, Haviland Morris, Dick Miller | Year: 1990 | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 109,
+          "synopsis": "The most hellzapoppin’, gonzorific, take-no-prisoners gizmopalooza ever unleashed! Joe Dante’s little monster masterpiece multiplies the madness, moving the mayhem to the big city as the mischievous munchies overrun a state-of-the-art new building. Featuring great cameos and gags galore, plus gloriously outlandish practical effects designed by the great Rick Baker, Gremlins 2: The New Batch is pure anarchic energy exploding on screen and one of the most unconventional studio pictures ever.\n\n“This uninhibited and uproarious monster bash, directed by Joe Dante, is more quick-witted and ironic than the original; it sets forth a savvy, slaphappy agenda before the opening credits and follows it straight through to the end, and even beyond.” – Michael Sragow, New Yorker\n\n“ Gremlins 2: The New Batch speaks to the gleeful hell-raising monster in each of us, and it speaks with much more verve, cleverness and good humor than the film on which it is based. Add this to the very short list of sequels that neatly surpass their predecessors.” – Janet Maslin, The New York Times",
+          "showtimes": [
+            "Sat December 26 - 2:00 pm"
           ],
           "shows": [
             {
               "date": "2026-12-26",
               "times": [
-                "19:00"
+                "14:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Hateful Eight (Multiplex Version)",
+          "url": "https://thenewbev.com/program/december-18-the-hateful-eight-midnight-show",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2017/03/hateful-eight-featured2.jpg",
+          "cast": "Director: Quentin Tarantino | Writer: Quentin Tarantino | Starring: Samuel L. Jackson, Kurt Russell, Jennifer Jason Leigh, Walton Goggins, Demián Bichir, Tim Roth, Michael Madsen and Bruce Dern | Year: 2015 | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 168,
+          "synopsis": "During a deadly snowstorm, a bounty hunter (Kurt Russell) rushes to bring his fugitive (Jennifer Jason Leigh) to justice. But losing their lead on the blizzard, they must seek refuge at Minnie’s Haberdashery where the mysterious strangers inside may not be who they seem. Written & directed by Quentin Tarantino and co-starring a stunning ensemble of QT favorites and pitch-perfect additions to his troupe: Samuel L. Jackson, Walton Goggins, Demián Bichir, Tim Roth, Michael Madsen and Bruce Dern round out The Hateful Eight .\n\n“The movie absolutely delivers on the sheer moment-to-moment pleasures fans have come to expect, from dynamite dialogue to powder-keg confrontations.” – Peter Debruge, Variety\n\n“An almost three-hour film that never drags, that is enjoyable from beginning to end.” – Mick LaSalle, San Francisco Chronicle",
+          "showtimes": [
+            "Fri December 18 - 11:59 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-18",
+              "times": [
+                "23:59"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Shining",
+          "url": "https://thenewbev.com/program/december-18-the-shining-friday-matinee-2",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Shining-featured.jpg",
+          "cast": "Director: Stanley Kubrick | Writer: Screenplay by Stanley Kubrick & Diane Johnson based upon the novel by Stephen King | Starring: Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers | Year: 1980 | Country: USA/UK | Format: 35mm",
+          "release_date": null,
+          "running_time": 144,
+          "synopsis": "All work and no play makes Jack a dull boy. Stanley Kubrick’s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son’s disturbing visions intensify, sanity will erode, and the gigantic lodge’s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema’s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.\n\n“Stanley Kubrick’s cold and frightening The Shining challenges us to decide: Who is the reliable observer? Whose idea of events can we trust? … It is this elusive open-endedness that makes Kubrick’s film so strangely disturbing.” – Roger Ebert\n\n“Kubrick made a majestically terrifying movie, where what you don’t see or comprehend shadows every move the characters make.” – Martin Scorsese",
+          "showtimes": [
+            "Fri December 18 - 2:00 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-18",
+              "times": [
+                "14:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://thenewbev.com/program/december-28-the-further-mis-adventures-of-cliff-booth",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2026/10/Cliff-Booth-featured2.jpg",
+          "cast": "Director: David Fincher | Writer: Quentin Tarantino | Starring: Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Karren Karagulian | Country: USA | Format: 35mm",
+          "release_date": null,
+          "running_time": 141,
+          "synopsis": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it’s 1977 and it’s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+          "showtimes": [
+            "Mon December 28 - 7:30 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-28",
+              "times": [
+                "19:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Shining",
+          "url": "https://thenewbev.com/program/december-19-the-shining-midnight-show",
+          "poster_url": "https://thenewbev.com/wp-content/uploads/2019/11/Shining-featured.jpg",
+          "cast": "Director: Stanley Kubrick | Writer: Screenplay by Stanley Kubrick & Diane Johnson based upon the novel by Stephen King | Starring: Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers | Year: 1980 | Country: USA/UK | Format: 35mm",
+          "release_date": null,
+          "running_time": 144,
+          "synopsis": "All work and no play makes Jack a dull boy. Stanley Kubrick’s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son’s disturbing visions intensify, sanity will erode, and the gigantic lodge’s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema’s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.\n\n“Stanley Kubrick’s cold and frightening The Shining challenges us to decide: Who is the reliable observer? Whose idea of events can we trust? … It is this elusive open-endedness that makes Kubrick’s film so strangely disturbing.” – Roger Ebert\n\n“Kubrick made a majestically terrifying movie, where what you don’t see or comprehend shadows every move the characters make.” – Martin Scorsese",
+          "showtimes": [
+            "Sat December 19 - 11:59 pm"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "23:59"
               ]
             }
           ]
@@ -501,15 +501,164 @@
       "id": "vista",
       "name": "Vista Theater Hollywood",
       "province": "Los Angeles",
-      "updated_at": "2026-12-18T20:59:55.132901681+01:00",
+      "updated_at": "2026-12-18T21:40:51.696722283+01:00",
       "films": []
     },
     {
       "id": "porto-astra",
       "name": "Cinema Porto Astra",
       "province": "Padova",
-      "updated_at": "2026-12-18T20:59:29.882484064+01:00",
+      "updated_at": "2026-12-18T21:40:23.054495880+01:00",
       "films": [
+        {
+          "title": "Salute!",
+          "url": "https://portoastra.it/film/salute",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/CreativitaÌ-alternativa-002_edited.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo. Salute! racconta con ironia e umanità un piccolo ospedale del Molise che diventa lo specchio di un Paese intero: fragile, contraddittorio, esasperante, ma anche generoso, battagliero e capace di non lasciare indietro nessuno.",
+          "showtimes": [
+            "Mercoledì  23/12 ore 20.15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-23",
+              "times": [
+                "20:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hexe - Il Regno delle Streghe",
+          "url": "https://portoastra.it/film/hexe-il-regno-delle-streghe",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/06/hexeilregnodellestreghe.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Billie è un’adolescente impulsiva e anticonformista che vive con la prudente madre Alice. Quando scatena accidentalmente dei poteri magici, viene catapultata nel regno di Hexe, dove incontra Ms. Quill ed Elias Quire. Nel corso di un viaggio ricco di sorprese, Billie scopre segreti di famiglia destinati a cambiare per sempre il mondo delle streghe.",
+          "showtimes": [
+            "Sabato  19/12 ore 14.40",
+            "Domenica  20/12 ore 11.00, 14.40"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "14:40"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "11:00",
+                "14:40"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Un talento per il crimine",
+          "url": "https://portoastra.it/film/a-talent-for-murder",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/atalentformurder.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Patricia Highsmith vive isolata in Svizzera, lontana dal mondo e dai personaggi che l’hanno resa celebre. L’arrivo di un giovane editore da New York, deciso a convincerla a scrivere un ultimo romanzo con Tom Ripley, riapre vecchie ferite e dà inizio a un inquietante gioco psicologico in cui realtà e finzione si confondono sempre di più.",
+          "showtimes": [
+            "Venerdì  18/12 ore 22.10",
+            "Sabato  19/12 ore 15.10, 17.20, 20.00, 22.10",
+            "Domenica  20/12 ore 10.45, 15.10, 17.20, 19.30, 21.45",
+            "Lunedì  21/12 ore 17.20, 20.20",
+            "Martedì  22/12 ore 17.20, 20.20",
+            "Mercoledì  23/12 ore 16.45, 22.20"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-18",
+              "times": [
+                "22:10"
+              ]
+            },
+            {
+              "date": "2026-12-19",
+              "times": [
+                "15:10",
+                "17:20",
+                "20:00",
+                "22:10"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:45",
+                "15:10",
+                "17:20",
+                "19:30",
+                "21:45"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:20",
+                "20:20"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:20",
+                "20:20"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "16:45",
+                "22:20"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fjord",
+          "url": "https://portoastra.it/film/fjord",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/fjord.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "I Gheorghiu, una devota coppia rumeno-norvegese, si trasferiscono in un villaggio situato in un fiordo remoto, dove stringono amicizia con i vicini, gli Halberg. I loro figli si avvicinano nonostante le diverse educazioni ricevute. Quando l'adolescente Elia Gheorghiu si presenta a scuola con alcuni lividi sul corpo, la comunità si chiede se l'educazione tradizionale che i figli Gheorghiu ricevono dai genitori possa avere a che fare con la cosa.",
+          "showtimes": [
+            "Sabato  19/12 ore 14.50",
+            "Domenica  20/12 ore 10.30, 14.50",
+            "Martedì  22/12 ore 17.10, 20.10"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "14:50"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:30",
+                "14:50"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:10",
+                "20:10"
+              ]
+            }
+          ]
+        },
         {
           "title": "Avengers - Doomsday",
           "url": "https://portoastra.it/film/avengers-doomsday",
@@ -519,7 +668,6 @@
           "running_time": null,
           "synopsis": "Gli amati eroi provenienti da tre universi distinti si troveranno su una rotta di collisione letale e dovranno affrontare una minaccia esistenziale senza precedenti.",
           "showtimes": [
-            "Venerdì  18/12 ore 20.30, 21.00",
             "Sabato  19/12 ore 14.45, 17.00, 18.00, 20.30, 21.30",
             "Domenica  20/12 ore 14.45, 17.00, 18.00, 20.30, 21.30",
             "Lunedì  21/12 ore 17.00, 17.45, 20.30, 21.00",
@@ -527,13 +675,6 @@
             "Mercoledì  23/12 ore 17.00, 17.30, 20.30, 21.00"
           ],
           "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "20:30",
-                "21:00"
-              ]
-            },
             {
               "date": "2026-12-19",
               "times": [
@@ -584,151 +725,65 @@
           ]
         },
         {
-          "title": "Fjord",
-          "url": "https://portoastra.it/film/fjord",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/fjord.jpg",
+          "title": "Nella gioia e nel dolore",
+          "url": "https://portoastra.it/film/nella-gioia-e-nel-dolore",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/nellagioiaeneldolore.jpg",
           "cast": null,
           "release_date": null,
           "running_time": null,
-          "synopsis": "I Gheorghiu, una devota coppia rumeno-norvegese, si trasferiscono in un villaggio situato in un fiordo remoto, dove stringono amicizia con i vicini, gli Halberg. I loro figli si avvicinano nonostante le diverse educazioni ricevute. Quando l'adolescente Elia Gheorghiu si presenta a scuola con alcuni lividi sul corpo, la comunità si chiede se l'educazione tradizionale che i figli Gheorghiu ricevono dai genitori possa avere a che fare con la cosa.",
+          "synopsis": "Una diva del cinema, un gruppo di amici e il potere dei ricordi si intrecciano in una storia che celebra l'amore e l'amicizia, capaci di resistere al tempo, tra gioie e dolori.",
           "showtimes": [
-            "Sabato  19/12 ore 14.50",
-            "Domenica  20/12 ore 10.30, 14.50",
-            "Martedì  22/12 ore 17.10, 20.10"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "14:50"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "10:30",
-                "14:50"
-              ]
-            },
-            {
-              "date": "2026-12-22",
-              "times": [
-                "17:10",
-                "20:10"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Hexe - Il Regno delle Streghe",
-          "url": "https://portoastra.it/film/hexe-il-regno-delle-streghe",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/06/hexeilregnodellestreghe.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Billie è un’adolescente impulsiva e anticonformista che vive con la prudente madre Alice. Quando scatena accidentalmente dei poteri magici, viene catapultata nel regno di Hexe, dove incontra Ms. Quill ed Elias Quire. Nel corso di un viaggio ricco di sorprese, Billie scopre segreti di famiglia destinati a cambiare per sempre il mondo delle streghe.",
-          "showtimes": [
-            "Sabato  19/12 ore 14.40",
-            "Domenica  20/12 ore 11.00, 14.40"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "14:40"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "11:00",
-                "14:40"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Un talento per il crimine",
-          "url": "https://portoastra.it/film/a-talent-for-murder",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/atalentformurder.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Patricia Highsmith vive isolata in Svizzera, lontana dal mondo e dai personaggi che l’hanno resa celebre. L’arrivo di un giovane editore da New York, deciso a convincerla a scrivere un ultimo romanzo con Tom Ripley, riapre vecchie ferite e dà inizio a un inquietante gioco psicologico in cui realtà e finzione si confondono sempre di più.",
-          "showtimes": [
-            "Venerdì  18/12 ore 20.00, 22.10",
-            "Sabato  19/12 ore 15.10, 17.20, 20.00, 22.10",
-            "Domenica  20/12 ore 10.45, 15.10, 17.20, 19.30, 21.45",
-            "Lunedì  21/12 ore 17.20, 20.20",
-            "Martedì  22/12 ore 17.20, 20.20",
-            "Mercoledì  23/12 ore 16.45, 22.20"
+            "Venerdì  18/12 ore 22.25",
+            "Sabato  19/12 ore 16.45, 19.45, 22.25",
+            "Domenica  20/12 ore 10.40, 15.15, 18.15, 20.40",
+            "Lunedì  21/12 ore 16.50, 20.00",
+            "Martedì  22/12 ore 16.50, 20.00",
+            "Mercoledì  23/12 ore 16.45, 19.45, 22.25"
           ],
           "shows": [
             {
               "date": "2026-12-18",
               "times": [
-                "20:00",
-                "22:10"
+                "22:25"
               ]
             },
             {
               "date": "2026-12-19",
               "times": [
-                "15:10",
-                "17:20",
-                "20:00",
-                "22:10"
+                "16:45",
+                "19:45",
+                "22:25"
               ]
             },
             {
               "date": "2026-12-20",
               "times": [
-                "10:45",
-                "15:10",
-                "17:20",
-                "19:30",
-                "21:45"
+                "10:40",
+                "15:15",
+                "18:15",
+                "20:40"
               ]
             },
             {
               "date": "2026-12-21",
               "times": [
-                "17:20",
-                "20:20"
+                "16:50",
+                "20:00"
               ]
             },
             {
               "date": "2026-12-22",
               "times": [
-                "17:20",
-                "20:20"
+                "16:50",
+                "20:00"
               ]
             },
             {
               "date": "2026-12-23",
               "times": [
                 "16:45",
-                "22:20"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Salute!",
-          "url": "https://portoastra.it/film/salute",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/CreativitaÌ-alternativa-002_edited.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo. Salute! racconta con ironia e umanità un piccolo ospedale del Molise che diventa lo specchio di un Paese intero: fragile, contraddittorio, esasperante, ma anche generoso, battagliero e capace di non lasciare indietro nessuno.",
-          "showtimes": [
-            "Mercoledì  23/12 ore 20.15"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-23",
-              "times": [
-                "20:15"
+                "19:45",
+                "22:25"
               ]
             }
           ]
@@ -742,7 +797,7 @@
           "running_time": null,
           "synopsis": "Ora spietato Imperatore, Paul deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato da visioni del crollo imperiale e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, con Chani al centro del mistero che si va svelando. Mentre la ribellione cova e i nemici si stringono intorno a lui, Paul dovrà confrontarsi con il vero costo del potere e con il destino delle persone che ama di più.",
           "showtimes": [
-            "Venerdì  18/12 ore 19.15, 20.15, 22.15",
+            "Venerdì  18/12 ore 22.15",
             "Sabato  19/12 ore 15.15, 17.45, 18.15, 20.50, 21.15",
             "Domenica  20/12 ore 14.30, 17.30, 17.45, 20.50, 21.15",
             "Lunedì  21/12 ore 17.15, 17.30, 20.15, 20.45",
@@ -753,8 +808,6 @@
             {
               "date": "2026-12-18",
               "times": [
-                "19:15",
-                "20:15",
                 "22:15"
               ]
             },
@@ -809,71 +862,6 @@
           ]
         },
         {
-          "title": "Nella gioia e nel dolore",
-          "url": "https://portoastra.it/film/nella-gioia-e-nel-dolore",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/nellagioiaeneldolore.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Una diva del cinema, un gruppo di amici e il potere dei ricordi si intrecciano in una storia che celebra l'amore e l'amicizia, capaci di resistere al tempo, tra gioie e dolori.",
-          "showtimes": [
-            "Venerdì  18/12 ore 19.45, 22.25",
-            "Sabato  19/12 ore 16.45, 19.45, 22.25",
-            "Domenica  20/12 ore 10.40, 15.15, 18.15, 20.40",
-            "Lunedì  21/12 ore 16.50, 20.00",
-            "Martedì  22/12 ore 16.50, 20.00",
-            "Mercoledì  23/12 ore 16.45, 19.45, 22.25"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "19:45",
-                "22:25"
-              ]
-            },
-            {
-              "date": "2026-12-19",
-              "times": [
-                "16:45",
-                "19:45",
-                "22:25"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "10:40",
-                "15:15",
-                "18:15",
-                "20:40"
-              ]
-            },
-            {
-              "date": "2026-12-21",
-              "times": [
-                "16:50",
-                "20:00"
-              ]
-            },
-            {
-              "date": "2026-12-22",
-              "times": [
-                "16:50",
-                "20:00"
-              ]
-            },
-            {
-              "date": "2026-12-23",
-              "times": [
-                "16:45",
-                "19:45",
-                "22:25"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Succederà questa notte",
           "url": "https://portoastra.it/film/succedera-questa-notte",
           "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/succederaquestanotte.jpg",
@@ -882,7 +870,7 @@
           "running_time": null,
           "synopsis": "Io ti aspetto, tutto il tempo che vuoi. Ma succederà prima o poi?",
           "showtimes": [
-            "Venerdì  18/12 ore 20.10, 22.20",
+            "Venerdì  18/12 ore 22.20",
             "Sabato  19/12 ore 14.55, 17.10, 20.10, 22.20",
             "Domenica  20/12 ore 10.50, 14.35, 16.50, 19.00, 21.20",
             "Lunedì  21/12 ore 17.10, 20.10",
@@ -892,7 +880,6 @@
             {
               "date": "2026-12-18",
               "times": [
-                "20:10",
                 "22:20"
               ]
             },
@@ -937,7 +924,7 @@
       "id": "rex-padova",
       "name": "Cinema Rex Padova",
       "province": "Padova",
-      "updated_at": "2026-12-18T20:59:29.882292473+01:00",
+      "updated_at": "2026-12-18T21:40:23.054318545+01:00",
       "films": [
         {
           "title": "Aspettando Il Krampus",
@@ -1355,7 +1342,7 @@
       "id": "cineplex-moderno",
       "name": "Cineplex Moderno Due Carrare",
       "province": "Padova",
-      "updated_at": "2026-12-18T20:59:29.882711730+01:00",
+      "updated_at": "2026-12-18T21:40:23.054696624+01:00",
       "films": [
         {
           "title": "AVENGERS DOOMSDAY",
@@ -1366,9 +1353,6 @@
           "running_time": 151,
           "synopsis": "Con il Multiverso sull'orlo del collasso, gli Avengers tornano a riunirsi per affrontare la minaccia definitiva: lo spietato Victor Von Doom. Un'epica e disperata battaglia per salvare ogni dimensione conosciuta sta per iniziare. L'atteso e monumentale evento cinematografico destinato a sconvolgere per sempre l'Universo Marvel.\n\nCon il Multiverso sull'orlo del collasso, gli Avengers tornano a riunirsi per affrontare la minaccia definitiva: lo spietato Victor Von Doom. Un'epica e disperata battaglia per salvare ogni dimensione conosciuta sta per iniziare. L'atteso e monumentale evento cinematografico destinato a sconvolgere per sempre l'Universo Marvel.\n\nVivi la piena esperienza dell'Infinity Vision nelle nostre sale 1, 2 e 3!",
           "showtimes": [
-            "Venerdì 18/12/2026 ore 21:00",
-            "Venerdì 18/12/2026 ore 21:15",
-            "Venerdì 18/12/2026 ore 21:30",
             "Venerdì 18/12/2026 ore 21:45",
             "Venerdì 18/12/2026 ore 22:30",
             "Venerdì 18/12/2026 ore 23:15",
@@ -1511,9 +1495,6 @@
             {
               "date": "2026-12-18",
               "times": [
-                "21:00",
-                "21:15",
-                "21:30",
                 "21:45",
                 "22:30",
                 "23:15"
@@ -1687,7 +1668,7 @@
           "cast": "Regia: Francis Lawrence. Con: Joseph Zada, Elle Fanning, Ralph Fiennes, Maya Hawke, Glenn Close, Jennifer L...",
           "release_date": "2026",
           "running_time": 150,
-          "synopsis": "Mentre Panem si prepara alla 50ª edizione degli Hunger Games, il giovane Haymitch Abernathy viene estratto per la letale Edizione della Memoria. Costretto a scendere nell'arena contro ogni probabilità, dovrà sopravvivere a un brutale massacro che forgerà per sempre il suo destino, sfidando le spietate regole di Capitol City.\n\nMentre Panem si prepara alla 50ª edizione degli Hunger Games, il giovane Haymitch Abernathy viene estratto per la letale Edizione della Memoria. Costretto a scendere nell'arena contro ogni probabilità, dovrà sopravvivere a un brutale massacro che forgerà per sempre il suo destino, sfidando le spietate regole di Capitol City.",
+          "synopsis": "Mentre Panem si prepara alla 50ª edizione degli Hunger Games, il giovane Haymitch Abernathy viene estratto per la letale Edizione della Memoria. Costretto a scendere nell'arena contro ogni probabilità, dovrà sopravvivere a un brutale massacro che forgerà per sempre il suo destino, sfidando le spietate regole di Capitol City.\n\nMentre Panem si prepara alla 50ª edizione degli Hunger Games, il giovane Haymitch Abernathy viene estratto per la letale Edizione della Memoria. Costretto a scendere nell'arena contro ogni probabilità, dovrà sopravvivere a un brutale massacro che forgerà per sempre il suo destino, sfidando le spietate regole di Capitol City.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
             "Sabato 19/12/2026 ore 17:40",
             "Domenica 20/12/2026 ore 17:41"
@@ -1716,7 +1697,6 @@
           "running_time": 140,
           "synopsis": "Imperatore dell'universo, Paul Atreides è ormai prigioniero del proprio potere assoluto. Mentre una sanguinosa guerra santa brucia la galassia in suo nome, nemici occulti tramano nell'ombra per annientarlo. L'epico e tragico atto finale di Denis Villeneuve, dove il destino minaccia di schiacciare per sempre il mito del Messia.\n\nImperatore dell'universo, Paul Atreides è ormai prigioniero del proprio potere assoluto. Mentre una sanguinosa guerra santa brucia la galassia in suo nome, nemici occulti tramano nell'ombra per annientarlo. L'epico e tragico atto finale di Denis Villeneuve, dove il destino minaccia di schiacciare per sempre il mito del Messia.",
           "showtimes": [
-            "Venerdì 18/12/2026 ore 21:30",
             "Venerdì 18/12/2026 ore 23:20",
             "Sabato 19/12/2026 ore 10:30",
             "Sabato 19/12/2026 ore 11:15",
@@ -1755,7 +1735,6 @@
             {
               "date": "2026-12-18",
               "times": [
-                "21:30",
                 "23:20"
               ]
             },
@@ -1825,7 +1804,7 @@
           "cast": "Regia: Jason Hand. Con: Rashida Jones, Wayne Knight, Alan Tudyk, Bill Farmer",
           "release_date": "2026",
           "running_time": 103,
-          "synopsis": "L'impulsiva adolescente Billie risveglia per errore dei misteriosi poteri magici e viene catapultata, insieme alla prudente madre Alice, nello straordinario e caotico regno incantato di Hexe.   Mentre affrontano bizzarre creature, la Regina Celeste cerca di sfruttare il dono della ragazza per proteggere il proprio dominio.\n\nPer sventare la minaccia e fare ritorno a casa, madre e figlia dovranno superare i loro scompigli generazionali e fare luce sugli oscuri segreti che legano la loro famiglia a quel mondo magico.\n\nL'impulsiva adolescente Billie risveglia per errore dei misteriosi poteri magici e viene catapultata, insieme alla prudente madre Alice, nello straordinario e caotico regno incantato di Hexe.   Mentre affrontano bizzarre creature, la Regina Celeste cerca di sfruttare il dono della ragazza per proteggere il proprio dominio.\n\nPer sventare la minaccia e fare ritorno a casa, madre e figlia dovranno superare i loro scompigli generazionali e fare luce sugli oscuri segreti che legano la loro famiglia a quel mondo magico.",
+          "synopsis": "L'impulsiva adolescente Billie risveglia per errore dei misteriosi poteri magici e viene catapultata, insieme alla prudente madre Alice, nello straordinario e caotico regno incantato di Hexe.   Mentre affrontano bizzarre creature, la Regina Celeste cerca di sfruttare il dono della ragazza per proteggere il proprio dominio.\n\nPer sventare la minaccia e fare ritorno a casa, madre e figlia dovranno superare i loro scompigli generazionali e fare luce sugli oscuri segreti che legano la loro famiglia a quel mondo magico.\n\nL'impulsiva adolescente Billie risveglia per errore dei misteriosi poteri magici e viene catapultata, insieme alla prudente madre Alice, nello straordinario e caotico regno incantato di Hexe.   Mentre affrontano bizzarre creature, la Regina Celeste cerca di sfruttare il dono della ragazza per proteggere il proprio dominio.\n\nPer sventare la minaccia e fare ritorno a casa, madre e figlia dovranno superare i loro scompigli generazionali e fare luce sugli oscuri segreti che legano la loro famiglia a quel mondo magico.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
             "Sabato 19/12/2026 ore 14:30",
             "Domenica 20/12/2026 ore 11:00",
@@ -1875,7 +1854,7 @@
           "cast": "Regia: Ti West. Con: Johnny Depp, Rupert Grint, Daisy Ridley",
           "release_date": "2026",
           "running_time": 116,
-          "synopsis": "Un'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.\n\nUn'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.",
+          "synopsis": "Un'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.\n\nUn'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
             "Sabato 19/12/2026 ore 10:30",
             "Sabato 19/12/2026 ore 15:10",
@@ -2095,7 +2074,7 @@
           "cast": "Regia: Robert Eggers. Con: Aaron Taylor Johnson, Lily Rose Depp, Willem Dafoe",
           "release_date": "2026",
           "running_time": 120,
-          "synopsis": "Un contadino maledetto lotta per proteggere la sua famiglia da un mostro in un cupo film gotico sul folklore dei lupi mannari firmato da Robert Eggers.\n\nUn contadino maledetto lotta per proteggere la sua famiglia da un mostro in un cupo film gotico sul folklore dei lupi mannari firmato da Robert Eggers.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
+          "synopsis": "Un contadino maledetto lotta per proteggere la sua famiglia da un mostro in un cupo film gotico sul folklore dei lupi mannari firmato da Robert Eggers.\n\nUn contadino maledetto lotta per proteggere la sua famiglia da un mostro in un cupo film gotico sul folklore dei lupi mannari firmato da Robert Eggers.",
           "showtimes": [
             "Venerdì 01/01/2027 ore 21:30",
             "Sabato 02/01/2027 ore 21:30",
@@ -2150,7 +2129,7 @@
           "cast": "Regia: Genki Kawamura. Con: Kazunari Ninomiya, Yamato Kochi, Naru Asanuma, Kotone Hanase, Nana Komatsu",
           "release_date": "2025",
           "running_time": 95,
-          "synopsis": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8.\n\nLe regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.\n\nPoi esci dall'uscita 8.\n\nMa anche una sola svista lo riporterà al punto di partenza.\n\nRiuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?\n\nUn uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8.\n\nLe regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.\n\nPoi esci dall'uscita 8.\n\nMa anche una sola svista lo riporterà al punto di partenza.\n\nRiuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
+          "synopsis": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8.\n\nLe regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.\n\nPoi esci dall'uscita 8.\n\nMa anche una sola svista lo riporterà al punto di partenza.\n\nRiuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?\n\nUn uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8.\n\nLe regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.\n\nPoi esci dall'uscita 8.\n\nMa anche una sola svista lo riporterà al punto di partenza.\n\nRiuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
           "showtimes": [
             "Sabato 19/12/2026 ore 23:16",
             "Domenica 20/12/2026 ore 23:15",
@@ -2335,7 +2314,7 @@
       "id": "multi-astra",
       "name": "Multi Astra Padova",
       "province": "Padova",
-      "updated_at": "2026-12-18T20:59:29.883239611+01:00",
+      "updated_at": "2026-12-18T21:40:23.055228329+01:00",
       "films": [
         {
           "title": "I swear – E’ più forte di me",
@@ -2477,27 +2456,6 @@
           ]
         },
         {
-          "title": "Scrooge e gli spiriti del Natale",
-          "url": "https://multiastra.it/film/scrooge-e-gli-spiriti-del-natale",
-          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/10/scroogeeglispiritidelnatale.jpg",
-          "cast": "Regia: Ti West. Attori: Johnny Depp, Rupert Grint, Andrea Riseborough. Genere: Fantasy, Drammatico",
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Nella Londra di Charles Dickens, un uomo intraprende uno straordinario viaggio soprannaturale che lo costringe a confrontarsi con il proprio passato, il presente e il futuro. Guidato da misteriose presenze, dovrà fare i conti con i suoi errori e trovare la possibilità di una seconda occasione e della redenzione.",
-          "showtimes": [
-            "Martedì  22/12 ore 17.00, 20.30"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-22",
-              "times": [
-                "17:00",
-                "20:30"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Succederà questa notte",
           "url": "https://multiastra.it/film/succedera-questa-notte",
           "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/succederaquestanotte.jpg",
@@ -2557,6 +2515,27 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Scrooge e gli spiriti del Natale",
+          "url": "https://multiastra.it/film/scrooge-e-gli-spiriti-del-natale",
+          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/10/scroogeeglispiritidelnatale.jpg",
+          "cast": "Regia: Ti West. Attori: Johnny Depp, Rupert Grint, Andrea Riseborough. Genere: Fantasy, Drammatico",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Nella Londra di Charles Dickens, un uomo intraprende uno straordinario viaggio soprannaturale che lo costringe a confrontarsi con il proprio passato, il presente e il futuro. Guidato da misteriose presenze, dovrà fare i conti con i suoi errori e trovare la possibilità di una seconda occasione e della redenzione.",
+          "showtimes": [
+            "Martedì  22/12 ore 17.00, 20.30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:00",
+                "20:30"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2564,7 +2543,7 @@
       "id": "cinemazero",
       "name": "Cinemazero Pordenone",
       "province": "Pordenone",
-      "updated_at": "2026-12-18T20:54:31.660102398+01:00",
+      "updated_at": "2026-12-18T21:35:24.672228583+01:00",
       "films": [
         {
           "title": "I swear – è piú forte di me",
@@ -3109,13 +3088,13 @@
           "showtimes": [
             "1926 del Gray:",
             "28 Lun 20:45",
-            "18 Ven 20:22"
+            "18 Ven 21:05"
           ],
           "shows": [
             {
               "date": "2026-12-18",
               "times": [
-                "20:22"
+                "21:05"
               ]
             },
             {
@@ -3172,7 +3151,7 @@
       "id": "cristallo-rassegne",
       "name": "Cinema Cristallo Oderzo (rassegna)",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:59:41.309449876+01:00",
+      "updated_at": "2026-12-18T21:40:37.909987394+01:00",
       "films": [
         {
           "title": "I FIGLI DELLA SCIMMIA",
@@ -3547,14 +3526,14 @@
       "id": "edera-rassegne",
       "name": "Cinema Edera (rassegne)",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:59:41.309726932+01:00",
+      "updated_at": "2026-12-18T21:40:37.910290636+01:00",
       "films": []
     },
     {
       "id": "edera",
       "name": "Cinema Multisala Edera",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:54:31.659569711+01:00",
+      "updated_at": "2026-12-18T21:35:24.671721294+01:00",
       "films": [
         {
           "title": "IL CASO MARIE-CLAIRE",
@@ -3965,7 +3944,7 @@
       "id": "manzoni",
       "name": "Cinema Multisala Manzoni",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:54:31.659827270+01:00",
+      "updated_at": "2026-12-18T21:35:24.671959637+01:00",
       "films": [
         {
           "title": "Hexe - Il regno delle streghe",
@@ -4199,7 +4178,7 @@
       "id": "cinergia",
       "name": "Cinergia Conegliano",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:54:31.659954291+01:00",
+      "updated_at": "2026-12-18T21:35:24.672082258+01:00",
       "films": [
         {
           "title": "(3D) AVENGERS: DOOMSDAY",
@@ -4364,7 +4343,7 @@
           "cast": "Con: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Mara Venier, Geppi Cucciari...",
           "release_date": null,
           "running_time": 135,
-          "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nAdriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
+          "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nAdriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
           "showtimes": [
             "Sabato 19/12/2026 ore 16:20",
             "Sabato 19/12/2026 ore 19:10",
@@ -4426,9 +4405,8 @@
           "cast": "Con: Timothée Chalamet, Zendaya, Florence Pugh, Isaach De Bankolé, Jason Momoa, Ja...",
           "release_date": null,
           "running_time": 140,
-          "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.\n\nPaul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+          "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.\n\nPaul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
-            "Venerdì 18/12/2026 ore 21:00",
             "Sabato 19/12/2026 ore 15:20",
             "Sabato 19/12/2026 ore 18:25",
             "Sabato 19/12/2026 ore 21:30",
@@ -4442,12 +4420,6 @@
             "Mercoledì 23/12/2026 ore 21:00"
           ],
           "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "21:00"
-              ]
-            },
             {
               "date": "2026-12-19",
               "times": [
@@ -4493,9 +4465,8 @@
           "cast": "Con: Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Ant...",
           "release_date": null,
           "running_time": 151,
-          "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.\n\nGli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
+          "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.\n\nGli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
-            "Venerdì 18/12/2026 ore 21:20",
             "Sabato 19/12/2026 ore 15:30",
             "Sabato 19/12/2026 ore 16:30",
             "Sabato 19/12/2026 ore 18:40",
@@ -4520,12 +4491,6 @@
             "Mercoledì 23/12/2026 ore 21:15"
           ],
           "shows": [
-            {
-              "date": "2026-12-18",
-              "times": [
-                "21:20"
-              ]
-            },
             {
               "date": "2026-12-19",
               "times": [
@@ -4601,14 +4566,14 @@
       "id": "pizzuti",
       "name": "Circolo Enrico Pizzuti",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:59:41.309729341+01:00",
+      "updated_at": "2026-12-18T21:40:37.910292971+01:00",
       "films": []
     },
     {
       "id": "space-silea",
       "name": "The Space Cinema - Silea",
       "province": "Treviso",
-      "updated_at": "2026-12-18T20:54:31.659476784+01:00",
+      "updated_at": "2026-12-18T21:35:24.670998863+01:00",
       "films": [
         {
           "title": "AVENGERS: DOOMSDAY",
@@ -4619,7 +4584,6 @@
           "running_time": 151,
           "synopsis": "Avengers: Doomsday segna l'attesissimo ritorno in sala dei supereroi vendicatori più amati dell'universo Marvel. I registi Anthony e Joe Russo firmano un nuovo, spettacolare capitolo cinematografico, pronto a ridefinire le sorti del franchise con battaglie epiche, nuovi nemici e colpi di scena indimenticabili.",
           "showtimes": [
-            "18 Dicembre 2026 ore 20:50 - 23:56",
             "18 Dicembre 2026 ore 21:20 - 00:26",
             "18 Dicembre 2026 ore 21:45 - 00:51",
             "18 Dicembre 2026 ore 22:00 - 01:06",
@@ -4627,12 +4591,225 @@
             "18 Dicembre 2026 ore 22:30 - 01:36",
             "18 Dicembre 2026 ore 22:45 - 01:51",
             "18 Dicembre 2026 ore 23:40 - 02:46",
-            "18 Dicembre 2026 ore 23:50 - 02:56"
+            "18 Dicembre 2026 ore 23:50 - 02:56",
+            "19 Dicembre 2026 ore 10:20 - 13:26",
+            "19 Dicembre 2026 ore 10:40 - 13:46",
+            "19 Dicembre 2026 ore 10:50 - 13:56",
+            "19 Dicembre 2026 ore 11:10 - 14:16",
+            "19 Dicembre 2026 ore 11:20 - 14:26",
+            "19 Dicembre 2026 ore 11:30 - 14:36",
+            "19 Dicembre 2026 ore 12:20 - 15:26",
+            "19 Dicembre 2026 ore 13:00 - 16:06",
+            "19 Dicembre 2026 ore 13:20 - 16:26",
+            "19 Dicembre 2026 ore 14:00 - 17:06",
+            "19 Dicembre 2026 ore 14:15 - 17:21",
+            "19 Dicembre 2026 ore 14:30 - 17:36",
+            "19 Dicembre 2026 ore 15:00 - 18:06",
+            "19 Dicembre 2026 ore 15:15 - 18:21",
+            "19 Dicembre 2026 ore 16:10 - 19:16",
+            "19 Dicembre 2026 ore 17:00 - 20:06",
+            "19 Dicembre 2026 ore 17:40 - 20:46",
+            "19 Dicembre 2026 ore 18:00 - 21:06",
+            "19 Dicembre 2026 ore 18:15 - 21:21",
+            "19 Dicembre 2026 ore 18:40 - 21:46",
+            "19 Dicembre 2026 ore 19:00 - 22:06",
+            "19 Dicembre 2026 ore 19:10 - 22:16",
+            "19 Dicembre 2026 ore 19:30 - 22:36",
+            "19 Dicembre 2026 ore 19:50 - 22:56",
+            "19 Dicembre 2026 ore 20:50 - 23:56",
+            "19 Dicembre 2026 ore 21:20 - 00:26",
+            "19 Dicembre 2026 ore 21:45 - 00:51",
+            "19 Dicembre 2026 ore 22:00 - 01:06",
+            "19 Dicembre 2026 ore 22:20 - 01:26",
+            "19 Dicembre 2026 ore 22:30 - 01:36",
+            "19 Dicembre 2026 ore 22:45 - 01:51",
+            "19 Dicembre 2026 ore 23:40 - 02:46",
+            "19 Dicembre 2026 ore 23:50 - 02:56",
+            "20 Dicembre 2026 ore 10:00 - 13:06",
+            "20 Dicembre 2026 ore 10:20 - 13:26",
+            "20 Dicembre 2026 ore 10:40 - 13:46",
+            "20 Dicembre 2026 ore 10:50 - 13:56",
+            "20 Dicembre 2026 ore 11:20 - 14:26",
+            "20 Dicembre 2026 ore 11:30 - 14:36",
+            "20 Dicembre 2026 ore 12:20 - 15:26",
+            "20 Dicembre 2026 ore 13:25 - 16:31",
+            "20 Dicembre 2026 ore 13:30 - 16:36",
+            "20 Dicembre 2026 ore 13:45 - 16:51",
+            "20 Dicembre 2026 ore 14:00 - 17:06",
+            "20 Dicembre 2026 ore 14:15 - 17:21",
+            "20 Dicembre 2026 ore 14:30 - 17:36",
+            "20 Dicembre 2026 ore 15:00 - 18:06",
+            "20 Dicembre 2026 ore 15:15 - 18:21",
+            "20 Dicembre 2026 ore 16:10 - 19:16",
+            "20 Dicembre 2026 ore 17:10 - 20:16",
+            "20 Dicembre 2026 ore 17:40 - 20:46",
+            "20 Dicembre 2026 ore 18:00 - 21:06",
+            "20 Dicembre 2026 ore 18:15 - 21:21",
+            "20 Dicembre 2026 ore 18:40 - 21:46",
+            "20 Dicembre 2026 ore 19:00 - 22:06",
+            "20 Dicembre 2026 ore 19:35 - 22:41",
+            "20 Dicembre 2026 ore 20:00 - 23:06",
+            "20 Dicembre 2026 ore 21:00 - 00:06",
+            "20 Dicembre 2026 ore 21:20 - 00:26",
+            "20 Dicembre 2026 ore 21:35 - 00:41",
+            "20 Dicembre 2026 ore 21:45 - 00:51",
+            "20 Dicembre 2026 ore 22:00 - 01:06",
+            "20 Dicembre 2026 ore 22:20 - 01:26",
+            "20 Dicembre 2026 ore 22:40 - 01:46",
+            "21 Dicembre 2026 ore 14:05 - 17:11",
+            "21 Dicembre 2026 ore 14:30 - 17:36",
+            "21 Dicembre 2026 ore 14:40 - 17:46",
+            "21 Dicembre 2026 ore 14:50 - 17:56",
+            "21 Dicembre 2026 ore 15:10 - 18:16",
+            "21 Dicembre 2026 ore 15:20 - 18:26",
+            "21 Dicembre 2026 ore 15:45 - 18:51",
+            "21 Dicembre 2026 ore 16:10 - 19:16",
+            "21 Dicembre 2026 ore 16:55 - 20:01",
+            "21 Dicembre 2026 ore 17:10 - 20:16",
+            "21 Dicembre 2026 ore 17:40 - 20:46",
+            "21 Dicembre 2026 ore 18:05 - 21:11",
+            "21 Dicembre 2026 ore 18:20 - 21:26",
+            "21 Dicembre 2026 ore 18:40 - 21:46",
+            "21 Dicembre 2026 ore 19:00 - 22:06",
+            "21 Dicembre 2026 ore 19:20 - 22:26",
+            "21 Dicembre 2026 ore 20:10 - 23:16",
+            "21 Dicembre 2026 ore 21:10 - 00:16",
+            "21 Dicembre 2026 ore 21:20 - 00:26",
+            "21 Dicembre 2026 ore 21:45 - 00:51",
+            "21 Dicembre 2026 ore 21:55 - 01:01",
+            "21 Dicembre 2026 ore 22:10 - 01:16",
+            "21 Dicembre 2026 ore 22:20 - 01:26",
+            "21 Dicembre 2026 ore 22:35 - 01:41",
+            "21 Dicembre 2026 ore 22:50 - 01:56",
+            "22 Dicembre 2026 ore 14:00 - 17:06",
+            "22 Dicembre 2026 ore 14:15 - 17:21",
+            "22 Dicembre 2026 ore 14:40 - 17:46",
+            "22 Dicembre 2026 ore 15:00 - 18:06",
+            "22 Dicembre 2026 ore 15:20 - 18:26",
+            "22 Dicembre 2026 ore 15:50 - 18:56",
+            "22 Dicembre 2026 ore 16:20 - 19:26",
+            "22 Dicembre 2026 ore 17:00 - 20:06",
+            "22 Dicembre 2026 ore 17:20 - 20:26",
+            "22 Dicembre 2026 ore 17:40 - 20:46",
+            "22 Dicembre 2026 ore 18:05 - 21:11",
+            "22 Dicembre 2026 ore 18:20 - 21:26",
+            "22 Dicembre 2026 ore 18:40 - 21:46",
+            "22 Dicembre 2026 ore 19:00 - 22:06",
+            "22 Dicembre 2026 ore 19:20 - 22:26",
+            "22 Dicembre 2026 ore 20:10 - 23:16",
+            "22 Dicembre 2026 ore 21:10 - 00:16",
+            "22 Dicembre 2026 ore 21:20 - 00:26",
+            "22 Dicembre 2026 ore 21:45 - 00:51",
+            "22 Dicembre 2026 ore 22:00 - 01:06",
+            "22 Dicembre 2026 ore 22:10 - 01:16",
+            "22 Dicembre 2026 ore 22:20 - 01:26",
+            "22 Dicembre 2026 ore 22:30 - 01:36",
+            "22 Dicembre 2026 ore 22:45 - 01:51",
+            "23 Dicembre 2026 ore 10:40 - 13:46",
+            "23 Dicembre 2026 ore 10:50 - 13:56",
+            "23 Dicembre 2026 ore 11:00 - 14:06",
+            "23 Dicembre 2026 ore 11:30 - 14:36",
+            "23 Dicembre 2026 ore 12:20 - 15:26",
+            "23 Dicembre 2026 ore 12:50 - 15:56",
+            "23 Dicembre 2026 ore 13:30 - 16:36",
+            "23 Dicembre 2026 ore 14:00 - 17:06",
+            "23 Dicembre 2026 ore 14:15 - 17:21",
+            "23 Dicembre 2026 ore 14:30 - 17:36",
+            "23 Dicembre 2026 ore 14:55 - 18:01",
+            "23 Dicembre 2026 ore 15:00 - 18:06",
+            "23 Dicembre 2026 ore 15:15 - 18:21",
+            "23 Dicembre 2026 ore 16:00 - 19:06",
+            "23 Dicembre 2026 ore 16:50 - 19:56",
+            "23 Dicembre 2026 ore 17:10 - 20:16",
+            "23 Dicembre 2026 ore 17:40 - 20:46",
+            "23 Dicembre 2026 ore 18:15 - 21:21",
+            "23 Dicembre 2026 ore 18:40 - 21:46",
+            "23 Dicembre 2026 ore 18:50 - 21:56",
+            "23 Dicembre 2026 ore 19:00 - 22:06",
+            "23 Dicembre 2026 ore 19:30 - 22:36",
+            "23 Dicembre 2026 ore 19:50 - 22:56",
+            "23 Dicembre 2026 ore 21:00 - 00:06",
+            "23 Dicembre 2026 ore 21:20 - 00:26",
+            "23 Dicembre 2026 ore 21:45 - 00:51",
+            "23 Dicembre 2026 ore 22:00 - 01:06",
+            "23 Dicembre 2026 ore 22:15 - 01:21",
+            "23 Dicembre 2026 ore 22:20 - 01:26",
+            "23 Dicembre 2026 ore 22:40 - 01:46",
+            "23 Dicembre 2026 ore 22:55 - 02:01",
+            "23 Dicembre 2026 ore 23:30 - 02:36",
+            "24 Dicembre 2026 ore 11:00 - 14:06",
+            "24 Dicembre 2026 ore 11:15 - 14:21",
+            "24 Dicembre 2026 ore 11:30 - 14:36",
+            "24 Dicembre 2026 ore 12:00 - 15:06",
+            "24 Dicembre 2026 ore 12:20 - 15:26",
+            "24 Dicembre 2026 ore 12:40 - 15:46",
+            "24 Dicembre 2026 ore 13:00 - 16:06",
+            "24 Dicembre 2026 ore 13:30 - 16:36",
+            "24 Dicembre 2026 ore 14:00 - 17:06",
+            "24 Dicembre 2026 ore 14:45 - 17:51",
+            "24 Dicembre 2026 ore 14:55 - 18:01",
+            "24 Dicembre 2026 ore 15:10 - 18:16",
+            "24 Dicembre 2026 ore 15:30 - 18:36",
+            "24 Dicembre 2026 ore 15:50 - 18:56",
+            "24 Dicembre 2026 ore 16:30 - 19:36",
+            "24 Dicembre 2026 ore 16:50 - 19:56",
+            "24 Dicembre 2026 ore 17:10 - 20:16",
+            "24 Dicembre 2026 ore 17:40 - 20:46",
+            "24 Dicembre 2026 ore 18:40 - 21:46",
+            "24 Dicembre 2026 ore 18:50 - 21:56",
+            "24 Dicembre 2026 ore 19:00 - 22:06",
+            "24 Dicembre 2026 ore 19:20 - 22:26",
+            "24 Dicembre 2026 ore 20:00 - 23:06",
+            "24 Dicembre 2026 ore 20:30 - 23:36",
+            "24 Dicembre 2026 ore 21:00 - 00:06",
+            "24 Dicembre 2026 ore 21:20 - 00:26",
+            "24 Dicembre 2026 ore 21:45 - 00:51",
+            "24 Dicembre 2026 ore 22:10 - 01:16",
+            "24 Dicembre 2026 ore 22:20 - 01:26",
+            "24 Dicembre 2026 ore 22:40 - 01:46",
+            "24 Dicembre 2026 ore 22:50 - 01:56"
           ],
           "shows": [
             {
               "date": "2026-12-18",
               "times": [
+                "21:20",
+                "21:45",
+                "22:00",
+                "22:20",
+                "22:30",
+                "22:45",
+                "23:40",
+                "23:50"
+              ]
+            },
+            {
+              "date": "2026-12-19",
+              "times": [
+                "10:20",
+                "10:40",
+                "10:50",
+                "11:10",
+                "11:20",
+                "11:30",
+                "12:20",
+                "13:00",
+                "13:20",
+                "14:00",
+                "14:15",
+                "14:30",
+                "15:00",
+                "15:15",
+                "16:10",
+                "17:00",
+                "17:40",
+                "18:00",
+                "18:15",
+                "18:40",
+                "19:00",
+                "19:10",
+                "19:30",
+                "19:50",
                 "20:50",
                 "21:20",
                 "21:45",
@@ -4642,6 +4819,174 @@
                 "22:45",
                 "23:40",
                 "23:50"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:00",
+                "10:20",
+                "10:40",
+                "10:50",
+                "11:20",
+                "11:30",
+                "12:20",
+                "13:25",
+                "13:30",
+                "13:45",
+                "14:00",
+                "14:15",
+                "14:30",
+                "15:00",
+                "15:15",
+                "16:10",
+                "17:10",
+                "17:40",
+                "18:00",
+                "18:15",
+                "18:40",
+                "19:00",
+                "19:35",
+                "20:00",
+                "21:00",
+                "21:20",
+                "21:35",
+                "21:45",
+                "22:00",
+                "22:20",
+                "22:40"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "14:05",
+                "14:30",
+                "14:40",
+                "14:50",
+                "15:10",
+                "15:20",
+                "15:45",
+                "16:10",
+                "16:55",
+                "17:10",
+                "17:40",
+                "18:05",
+                "18:20",
+                "18:40",
+                "19:00",
+                "19:20",
+                "20:10",
+                "21:10",
+                "21:20",
+                "21:45",
+                "21:55",
+                "22:10",
+                "22:20",
+                "22:35",
+                "22:50"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "14:00",
+                "14:15",
+                "14:40",
+                "15:00",
+                "15:20",
+                "15:50",
+                "16:20",
+                "17:00",
+                "17:20",
+                "17:40",
+                "18:05",
+                "18:20",
+                "18:40",
+                "19:00",
+                "19:20",
+                "20:10",
+                "21:10",
+                "21:20",
+                "21:45",
+                "22:00",
+                "22:10",
+                "22:20",
+                "22:30",
+                "22:45"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "10:40",
+                "10:50",
+                "11:00",
+                "11:30",
+                "12:20",
+                "12:50",
+                "13:30",
+                "14:00",
+                "14:15",
+                "14:30",
+                "14:55",
+                "15:00",
+                "15:15",
+                "16:00",
+                "16:50",
+                "17:10",
+                "17:40",
+                "18:15",
+                "18:40",
+                "18:50",
+                "19:00",
+                "19:30",
+                "19:50",
+                "21:00",
+                "21:20",
+                "21:45",
+                "22:00",
+                "22:15",
+                "22:20",
+                "22:40",
+                "22:55",
+                "23:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "11:00",
+                "11:15",
+                "11:30",
+                "12:00",
+                "12:20",
+                "12:40",
+                "13:00",
+                "13:30",
+                "14:00",
+                "14:45",
+                "14:55",
+                "15:10",
+                "15:30",
+                "15:50",
+                "16:30",
+                "16:50",
+                "17:10",
+                "17:40",
+                "18:40",
+                "18:50",
+                "19:00",
+                "19:20",
+                "20:00",
+                "20:30",
+                "21:00",
+                "21:20",
+                "21:45",
+                "22:10",
+                "22:20",
+                "22:40",
+                "22:50"
               ]
             }
           ]
@@ -4655,17 +5000,137 @@
           "running_time": 140,
           "synopsis": "Dune - Parte Tre: l'epico e attesissimo nuovo capitolo della saga arriva sul grande schermo con un cast stellare (Timothée Chalamet, Zendaya, Florence Pugh, Jason Momoa, Anya Taylor-Joy, Robert Pattinson e Javier Bardem).",
           "showtimes": [
-            "18 Dicembre 2026 ore 20:45 - 23:50",
             "18 Dicembre 2026 ore 21:30 - 00:35",
-            "18 Dicembre 2026 ore 22:40 - 01:45"
+            "18 Dicembre 2026 ore 22:40 - 01:45",
+            "19 Dicembre 2026 ore 10:30 - 13:35",
+            "19 Dicembre 2026 ore 12:00 - 15:05",
+            "19 Dicembre 2026 ore 14:05 - 17:10",
+            "19 Dicembre 2026 ore 15:30 - 18:35",
+            "19 Dicembre 2026 ore 17:30 - 20:35",
+            "19 Dicembre 2026 ore 18:30 - 21:35",
+            "19 Dicembre 2026 ore 20:45 - 23:50",
+            "19 Dicembre 2026 ore 21:30 - 00:35",
+            "19 Dicembre 2026 ore 22:50 - 01:55",
+            "20 Dicembre 2026 ore 10:40 - 13:45",
+            "20 Dicembre 2026 ore 12:00 - 15:05",
+            "20 Dicembre 2026 ore 14:05 - 17:10",
+            "20 Dicembre 2026 ore 15:30 - 18:35",
+            "20 Dicembre 2026 ore 17:30 - 20:35",
+            "20 Dicembre 2026 ore 18:30 - 21:35",
+            "20 Dicembre 2026 ore 20:50 - 23:55",
+            "20 Dicembre 2026 ore 21:30 - 00:35",
+            "20 Dicembre 2026 ore 22:55 - 02:00",
+            "21 Dicembre 2026 ore 14:20 - 17:25",
+            "21 Dicembre 2026 ore 15:30 - 18:35",
+            "21 Dicembre 2026 ore 17:30 - 20:35",
+            "21 Dicembre 2026 ore 18:30 - 21:35",
+            "21 Dicembre 2026 ore 20:50 - 23:55",
+            "21 Dicembre 2026 ore 21:30 - 00:35",
+            "22 Dicembre 2026 ore 14:05 - 17:10",
+            "22 Dicembre 2026 ore 15:30 - 18:35",
+            "22 Dicembre 2026 ore 17:30 - 20:35",
+            "22 Dicembre 2026 ore 18:30 - 21:35",
+            "22 Dicembre 2026 ore 20:50 - 23:55",
+            "22 Dicembre 2026 ore 21:30 - 00:35",
+            "23 Dicembre 2026 ore 10:30 - 13:35",
+            "23 Dicembre 2026 ore 12:00 - 15:05",
+            "23 Dicembre 2026 ore 14:00 - 17:05",
+            "23 Dicembre 2026 ore 15:30 - 18:35",
+            "23 Dicembre 2026 ore 17:20 - 20:25",
+            "23 Dicembre 2026 ore 18:30 - 21:35",
+            "23 Dicembre 2026 ore 20:40 - 23:45",
+            "23 Dicembre 2026 ore 21:30 - 00:35",
+            "23 Dicembre 2026 ore 23:40 - 02:45",
+            "24 Dicembre 2026 ore 12:00 - 15:05",
+            "24 Dicembre 2026 ore 15:00 - 18:05",
+            "24 Dicembre 2026 ore 15:30 - 18:35",
+            "24 Dicembre 2026 ore 18:20 - 21:25",
+            "24 Dicembre 2026 ore 18:30 - 21:35",
+            "24 Dicembre 2026 ore 21:30 - 00:35",
+            "24 Dicembre 2026 ore 22:00 - 01:05"
           ],
           "shows": [
             {
               "date": "2026-12-18",
               "times": [
-                "20:45",
                 "21:30",
                 "22:40"
+              ]
+            },
+            {
+              "date": "2026-12-19",
+              "times": [
+                "10:30",
+                "12:00",
+                "14:05",
+                "15:30",
+                "17:30",
+                "18:30",
+                "20:45",
+                "21:30",
+                "22:50"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:40",
+                "12:00",
+                "14:05",
+                "15:30",
+                "17:30",
+                "18:30",
+                "20:50",
+                "21:30",
+                "22:55"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "14:20",
+                "15:30",
+                "17:30",
+                "18:30",
+                "20:50",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "14:05",
+                "15:30",
+                "17:30",
+                "18:30",
+                "20:50",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "10:30",
+                "12:00",
+                "14:00",
+                "15:30",
+                "17:20",
+                "18:30",
+                "20:40",
+                "21:30",
+                "23:40"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "12:00",
+                "15:00",
+                "15:30",
+                "18:20",
+                "18:30",
+                "21:30",
+                "22:00"
               ]
             }
           ]
@@ -4679,13 +5144,80 @@
           "running_time": 136,
           "synopsis": "Dal 17 dicembre arriva al cinema Nella gioia e nel dolore, il nuovo e attesissimo film diretto da Ferzan Ozpetek, impreziosito da un cast corale d'eccezione che include Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Angel Silvestre, Mara Venier, Geppi Cucciari, Milena Vukotic e la partecipazione straordinaria di Amanda Lear. La pellicola segue le vicende di Adriana Parigi, una diva del cinema amata dal pubblico e circondata da affetti profondi. Tra un gruppo di amici fidati, un matrimonio trasformatosi negli anni e un amore passionale e nascosto mai vissuto appieno, la sua vita emotiva tocca l'apice. Eppure, proprio al culmine della sua carriera, Adriana inizia lentamente a sgretolarsi. ",
           "showtimes": [
-            "19 Dicembre 2026 ore 00:05 - 02:56"
+            "19 Dicembre 2026 ore 00:05 - 02:56",
+            "19 Dicembre 2026 ore 14:50 - 17:41",
+            "19 Dicembre 2026 ore 17:15 - 20:06",
+            "19 Dicembre 2026 ore 20:30 - 23:21",
+            "20 Dicembre 2026 ore 00:05 - 02:56",
+            "20 Dicembre 2026 ore 14:50 - 17:41",
+            "20 Dicembre 2026 ore 17:15 - 20:06",
+            "20 Dicembre 2026 ore 20:30 - 23:21",
+            "21 Dicembre 2026 ore 14:00 - 16:51",
+            "21 Dicembre 2026 ore 18:50 - 21:41",
+            "21 Dicembre 2026 ore 20:30 - 23:21",
+            "22 Dicembre 2026 ore 14:10 - 17:01",
+            "22 Dicembre 2026 ore 18:50 - 21:41",
+            "22 Dicembre 2026 ore 20:30 - 23:21",
+            "23 Dicembre 2026 ore 11:45 - 14:36",
+            "23 Dicembre 2026 ore 16:15 - 19:06",
+            "23 Dicembre 2026 ore 18:20 - 21:11",
+            "23 Dicembre 2026 ore 20:30 - 23:21",
+            "24 Dicembre 2026 ore 11:45 - 14:36",
+            "24 Dicembre 2026 ore 16:15 - 19:06",
+            "24 Dicembre 2026 ore 18:20 - 21:11",
+            "24 Dicembre 2026 ore 22:45 - 01:36"
           ],
           "shows": [
             {
               "date": "2026-12-19",
               "times": [
-                "00:05"
+                "00:05",
+                "14:50",
+                "17:15",
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "00:05",
+                "14:50",
+                "17:15",
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "14:00",
+                "18:50",
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "14:10",
+                "18:50",
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "11:45",
+                "16:15",
+                "18:20",
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "11:45",
+                "16:15",
+                "18:20",
+                "22:45"
               ]
             }
           ]
@@ -4699,13 +5231,234 @@
           "running_time": 91,
           "synopsis": "Con l'inossidabile duo comico Ficarra e Picone, affiancati da Anna Foglietta, Vittoria Puccini e Giulia Fiume, arriva al cinema dal 26 novembre La notte delle fragole. Diretta da Alessandro Genovesi, questa nuova commedia brillante e ricca di imprevisti racconta con profonda ironia e sensibilità le complicate geometrie dell'amore. Una storia coinvolgente e divertente, pronta a far sorridere il pubblico esplorando i labirinti e le sorprese delle relazioni sentimentali. ",
           "showtimes": [
-            "19 Dicembre 2026 ore 00:20 - 02:26"
+            "19 Dicembre 2026 ore 00:20 - 02:26",
+            "20 Dicembre 2026 ore 00:20 - 02:26",
+            "20 Dicembre 2026 ore 23:25 - 01:31"
           ],
           "shows": [
             {
               "date": "2026-12-19",
               "times": [
                 "00:20"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "00:20",
+                "23:25"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SUCCEDERÀ QUESTA NOTTE",
+          "url": "https://www.thespacecinema.it/film/succedera-questa-notte",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/12/succedera-questa-notte/locandina_succederaquestanotte.jpg?rev=a879ae17b230455da4645d83b54a776b",
+          "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti, Andrea Lattanzi, Antonio De Matteo",
+          "release_date": "2026-12-03T00:00:00",
+          "running_time": 103,
+          "synopsis": "Succederà questa notte il nuovo film di Nanni Moretti, dal 3 dicembre al cinema. Una storia d’amore intima e vibrante, tratta dal libro \"Legami\" di Eshkol Nevo (Gramma Feltrinelli Editore): due vite che continuano a sfiorarsi, cercarsi e perdersi, sempre in bilico tra il desiderio e il momento giusto.",
+          "showtimes": [
+            "19 Dicembre 2026 ore 16:40 - 18:58",
+            "20 Dicembre 2026 ore 18:55 - 21:13",
+            "20 Dicembre 2026 ore 23:40 - 01:58",
+            "21 Dicembre 2026 ore 14:10 - 16:28",
+            "21 Dicembre 2026 ore 23:30 - 01:48",
+            "22 Dicembre 2026 ore 14:25 - 16:43",
+            "22 Dicembre 2026 ore 23:40 - 01:58",
+            "23 Dicembre 2026 ore 14:15 - 16:33",
+            "24 Dicembre 2026 ore 14:15 - 16:33"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "16:40"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "18:55",
+                "23:40"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "14:10",
+                "23:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "14:25",
+                "23:40"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "14:15"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "14:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "HEXE: il Regno delle Streghe",
+          "url": "https://www.thespacecinema.it/film/hexe-il-regno-delle-streghe",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/11/hexe/locandina_hexe.jpg?rev=0c94bfd9d1a34865bbd229278fa0d257",
+          "cast": " Fawn Veerasunthorn, Frank Welker, Tress MacNeille, Neil Morrissey",
+          "release_date": "2026-11-26T00:00:00",
+          "running_time": 109,
+          "synopsis": "Hexe: Il Regno delle Streghe presenta Billie, un’adolescente impulsiva e anticonformista, e sua madre Alice, una donna molto prudente. Quando Billie scatena accidentalmente dei segreti poteri magici, viene catapultata fuori dalla periferia in cui vive in un regno magico chiamato Hexe, dove viene accolta da Ms. Quill e da Elias Quire. ",
+          "showtimes": [
+            "19 Dicembre 2026 ore 10:35 - 12:59",
+            "19 Dicembre 2026 ore 14:30 - 16:54",
+            "20 Dicembre 2026 ore 16:55 - 19:19",
+            "23 Dicembre 2026 ore 12:10 - 14:34",
+            "24 Dicembre 2026 ore 10:50 - 13:14"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "10:35",
+                "14:30"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "16:55"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "12:10"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "10:50"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/12/extra/il-re-dei-re/locandina_ilredeire.jpg?rev=254fb5602b6543cbb7db76f9374e4cc0",
+          "cast": "Oscar Isaac, Kenneth Branagh, Roman Griffin Davis, Uma Thurman, Pierce Brosnan, Mark Hamill, Forest Whitaker, Ben Kingsley",
+          "release_date": "2026-12-03T00:00:00",
+          "running_time": 104,
+          "synopsis": "La vicenda segue Charles Dickens, il figlio Walter e l’inseparabile gatta Willa proprio nei giorni della messa in scena del Canto di Natale. Tutto ha inizio quando Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma così in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare davvero accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. ",
+          "showtimes": [
+            "19 Dicembre 2026 ore 10:10 - 12:29",
+            "20 Dicembre 2026 ore 11:05 - 13:24",
+            "23 Dicembre 2026 ore 11:25 - 13:44",
+            "24 Dicembre 2026 ore 11:25 - 13:44"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "10:10"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "11:05"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "11:25"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "11:25"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hunger Games - L'alba sulla mietitura",
+          "url": "https://www.thespacecinema.it/film/hunger-games-l-alba-sulla-mietitura",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/11/hunger-games---l-alba-sulla-mietitura/locandina_hungergameslalbasullamietitura.jpg?rev=d0cb9742750a471eae5c2f928453140e",
+          "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Elle Fanning, Kieran Culkin, Glenn Glose",
+          "release_date": "2026-11-19T00:00:00",
+          "running_time": 158,
+          "synopsis": "Hunger Games: L’alba Sulla Mietitura, l'atteso prequel della saga ti riporta a Panem, 24 anni prima degli eventi originali, per vivere la brutale Seconda Edizione della Memoria. All’alba dei 50esimi Hunger Games, il terrore avvolge i distretti: per l'anniversario, Capitol City esige il doppio dei tributi per l'arena più grandiosa e letale di sempre. ",
+          "showtimes": [
+            "19 Dicembre 2026 ore 11:00 - 14:13",
+            "20 Dicembre 2026 ore 11:20 - 14:33"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "11:00"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "11:20"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "OCEANIA (LIVE ACTION 2026)",
+          "url": "https://www.thespacecinema.it/film/oceania-live-action-2026",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/08/oceania-live-action/locandina_oceania.jpg?rev=448acb4286df4f2dbd1ead9cb4e01a9d",
+          "cast": "Catherine Laga'aia, Dwayne Johnson, Frankie Adams, Rena Owen, John Tui",
+          "release_date": "2026-08-19T00:00:00",
+          "running_time": 116,
+          "synopsis": "Nell'adattamento live-action Disney dell'acclamata avventura animata candidata all'Oscar®, Vaiana (Catherine Lagaʻaia) risponde al richiamo dell'oceano e, per la prima volta, viaggia oltre la barriera corallina dell’isola di Motunui con il famigerato semidio Maui (Dwayne Johnson) in un viaggio indimenticabile per riportare la prosperità al suo popolo.",
+          "showtimes": [
+            "20 Dicembre 2026 ore 10:30 - 13:01"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "BENTORNATI AL SUD",
+          "url": "https://www.thespacecinema.it/film/bentornati-al-sud",
+          "poster_url": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/12/bentornati-al-sud/locandina_bentornatialsud.jpg?rev=6c6bc9d91a04496b99b5f23d29b9569e",
+          "cast": " Valentina Lodovini, Angela Finocchiaro, Claudio Bisio",
+          "release_date": "2026-12-25T00:00:00",
+          "running_time": 105,
+          "synopsis": "Diretto da Luca Miniero, arriva al cinema Bentornati al Sud, la nuova esilarante commedia che vede tornare protagonista l'amatissima coppia formata da Claudio Bisio e Alessandro Siani. Alberto è finalmente andato in pensione e sogna una nuova vita al mare in Liguria, tra relax e passioni da coltivare. Mentre cerca di abituarsi alla sua nuova quotidianità, l’amico Mattia, a Castellabate, deve fare i conti con una promozione soffiata da un robot dotato di intelligenza artificiale e una famiglia tutt’altro che semplice da gestire. In cerca di aiuto, Mattia richiama Alberto al Sud e lo coinvolge in un’impresa ambiziosa: trasformare una vecchia struttura del paese in un B&B. ",
+          "showtimes": [
+            "25 Dicembre 2026 ore 00:05 - 02:25"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "00:05"
               ]
             }
           ]
@@ -4716,7 +5469,7 @@
       "id": "ariston-trieste",
       "name": "Cinema Ariston Trieste",
       "province": "Trieste",
-      "updated_at": "2026-12-18T20:59:30.239830380+01:00",
+      "updated_at": "2026-12-18T21:40:23.385122534+01:00",
       "films": []
     }
   ]
