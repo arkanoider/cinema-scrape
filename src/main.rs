@@ -17,6 +17,7 @@ mod vista_theatre;
 use berlinale::BerlinaleScraper;
 use cinema_edera::CinemaEderaScraper;
 use cinema_padova::FeedPadovaScraper;
+use cinema_scrape::data::{self, CinemaData};
 use cinema_scrape::{CinemaScraper, Film, generate_rss, generate_rss_merged};
 use cinema_trieste_scraper::CinemaTriesteScraper;
 use cinemazero::CinemazeroScraper;
@@ -30,8 +31,8 @@ use porto_astra::PortoAstraScraper;
 use rassegne_cristallo::RassegneScraperCristallo;
 use rassegne_edera::RassegneScraperEdera;
 use space_cinema::SpaceCinemaScraper;
-use vista_theatre::VistaTheatreScraper;
 use std::fs;
+use vista_theatre::VistaTheatreScraper;
 
 /// Which single feed to generate. If omitted, all feeds are generated.
 #[derive(Clone, PartialEq, ValueEnum)]
@@ -86,6 +87,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     fs::create_dir_all("docs/feeds")?;
     let client = reqwest::Client::builder().cookie_store(true).build()?;
     let feed_filter = Args::parse().feed;
+    // Structured export for the Telegram bot (merged with the existing file,
+    // so running a single --feed keeps the other cinemas).
+    let mut export = CinemaData::load_or_default(data::DATA_PATH);
 
     const SPACE_NAME: &str = "The Space Cinema - Silea";
     const EDERA_NAME: &str = "Cinema Multisala Edera";
@@ -152,6 +156,32 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                 (CINEMAZERO_NAME, cinemazero_films.as_slice()),
             ],
         )?;
+        export.upsert(data::cinema(
+            "space-silea",
+            SPACE_NAME,
+            "Treviso",
+            &space_films,
+        ));
+        export.upsert(data::cinema("edera", EDERA_NAME, "Treviso", &edera_films));
+        export.upsert(data::cinema(
+            "manzoni",
+            MANZONI_NAME,
+            "Treviso",
+            &manzoni_films,
+        ));
+        export.upsert(data::cinema(
+            "cinergia",
+            CINERGIA_NAME,
+            "Treviso",
+            &cinergia_films,
+        ));
+        export.upsert(data::cinema(
+            "cinemazero",
+            CINEMAZERO_NAME,
+            "Pordenone",
+            &cinemazero_films,
+        ));
+
         let feed_path = "docs/feeds/multisala.xml";
         fs::write(feed_path, rss_xml)?;
         println!("✓ Merged RSS feed saved to: {}", feed_path);
@@ -213,6 +243,31 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                 ("Multi Astra Padova", multi_astra_films.as_slice()),
             ],
         )?;
+        export.upsert(data::cinema(
+            "rex-padova",
+            "Cinema Rex Padova",
+            "Padova",
+            &padova_films,
+        ));
+        export.upsert(data::cinema(
+            "porto-astra",
+            "Cinema Porto Astra",
+            "Padova",
+            &porto_astra_films,
+        ));
+        export.upsert(data::cinema(
+            "cineplex-moderno",
+            "Cineplex Moderno Due Carrare",
+            "Padova",
+            &cineplex_moderno_films,
+        ));
+        export.upsert(data::cinema(
+            "multi-astra",
+            "Multi Astra Padova",
+            "Padova",
+            &multi_astra_films,
+        ));
+
         let padova_feed_path = padova_scraper.rss_filename();
         fs::write(&padova_feed_path, padova_rss_xml)?;
         println!("✓ Padova RSS feed saved to: {}", padova_feed_path);
@@ -235,6 +290,13 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://www.lacappellaunderground.org/ariston/programma/",
             "Programmazione Cinema Ariston - La Cappella Underground",
         )?;
+        export.upsert(data::cinema(
+            "ariston-trieste",
+            "Cinema Ariston Trieste",
+            "Trieste",
+            &trieste_films,
+        ));
+
         let trieste_feed_path = trieste_scraper.rss_filename();
         fs::write(&trieste_feed_path, trieste_rss_xml)?;
         println!("✓ Trieste RSS feed saved to: {}", trieste_feed_path);
@@ -281,6 +343,25 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                 (PIZZUTI_NAME, pizzuti_films.as_slice()),
             ],
         )?;
+        export.upsert(data::cinema(
+            "cristallo-rassegne",
+            "Cinema Cristallo Oderzo (rassegna)",
+            "Treviso",
+            &rassegne_films,
+        ));
+        export.upsert(data::cinema(
+            "edera-rassegne",
+            "Cinema Edera (rassegne)",
+            "Treviso",
+            &edera_rassegne_films,
+        ));
+        export.upsert(data::cinema(
+            "pizzuti",
+            PIZZUTI_NAME,
+            "Treviso",
+            &pizzuti_films,
+        ));
+
         let rassegne_feed_path = rassegne_scraper.rss_filename();
         fs::write(&rassegne_feed_path, rassegne_rss_xml)?;
         println!("✓ Rassegne RSS feed saved to: {}", rassegne_feed_path);
@@ -305,6 +386,13 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://www.berlinale.de/en/programme/on-sale-from-today.html",
             "Films in the Berlinale programme (on sale / in programme).",
         )?;
+        export.upsert(data::cinema(
+            "berlinale",
+            "Berlinale",
+            "Berlino",
+            &berlinale_films,
+        ));
+
         let berlinale_feed_path = berlinale_scraper.rss_filename();
         fs::write(&berlinale_feed_path, berlinale_rss_xml)?;
         println!("✓ Berlinale RSS feed saved to: {}", berlinale_feed_path);
@@ -327,6 +415,13 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://thenewbev.com/schedule/",
             "Schedule and program for The New Beverly Cinema (Quentin Tarantino's revival theater in Los Angeles).",
         )?;
+        export.upsert(data::cinema(
+            "new-beverly",
+            "The New Beverly Cinema",
+            "Los Angeles",
+            &new_bev_films,
+        ));
+
         let new_bev_feed_path = new_bev_scraper.rss_filename();
         fs::write(&new_bev_feed_path, new_bev_rss_xml)?;
         println!("✓ New Beverly RSS feed saved to: {}", new_bev_feed_path);
@@ -338,10 +433,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             VistaTheatreScraper::new("https://www.vistatheaterhollywood.com/".to_string());
 
         println!("\n=== Fetching from Vista Theater Hollywood ===\n");
-        let vista_films = vista_scraper
-            .fetch_films(&client)
-            .await
-            .unwrap_or_default();
+        let vista_films = vista_scraper.fetch_films(&client).await.unwrap_or_default();
         print_films(&vista_films);
 
         let vista_rss_xml = generate_rss(
@@ -350,10 +442,20 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://www.vistatheaterhollywood.com/",
             "Now playing at Vista Theater Hollywood — 35mm and 70mm presentations.",
         )?;
+        export.upsert(data::cinema(
+            "vista",
+            "Vista Theater Hollywood",
+            "Los Angeles",
+            &vista_films,
+        ));
+
         let vista_feed_path = vista_scraper.rss_filename();
         fs::write(&vista_feed_path, vista_rss_xml)?;
         println!("✓ Vista Theatre RSS feed saved to: {}", vista_feed_path);
     }
+
+    export.save(data::DATA_PATH)?;
+    println!("✓ JSON data saved to: {}", data::DATA_PATH);
 
     Ok(())
 }

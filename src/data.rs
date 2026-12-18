@@ -1,0 +1,97 @@
+//! Structured export of the scraped data (`docs/data/cinemas.json`).
+//!
+//! The RSS feeds are great for feed readers, but a bot (or any other client)
+//! needs structured data: which cinema, in which province, which films.
+//! This module defines that JSON format and the helpers to read/write it.
+
+use crate::Film;
+use serde::{Deserialize, Serialize};
+use std::path::Path;
+
+/// Default location of the JSON export (served by GitHub Pages like the feeds).
+pub const DATA_PATH: &str = "docs/data/cinemas.json";
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Cinema {
+    /// Short stable identifier, used e.g. in Telegram buttons (keep it short, ASCII).
+    pub id: String,
+    pub name: String,
+    /// Province / city used to group cinemas (e.g. "Treviso", "Padova").
+    pub province: String,
+    /// When this cinema was last scraped (RFC 3339).
+    pub updated_at: String,
+    pub films: Vec<Film>,
+}
+
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+pub struct CinemaData {
+    /// When the file was last written (RFC 3339).
+    pub generated_at: String,
+    pub cinemas: Vec<Cinema>,
+}
+
+impl CinemaData {
+    /// Load an existing export, or an empty one if the file is missing/invalid.
+    pub fn load_or_default(path: impl AsRef<Path>) -> Self {
+        std::fs::read_to_string(path)
+            .ok()
+            .and_then(|s| serde_json::from_str(&s).ok())
+            .unwrap_or_default()
+    }
+
+    /// Insert or replace a cinema (matched by `id`).
+    ///
+    /// Running the scraper with `--feed padova` only refreshes the Padova
+    /// cinemas: the others already in the file are kept.
+    pub fn upsert(&mut self, cinema: Cinema) {
+        match self.cinemas.iter_mut().find(|c| c.id == cinema.id) {
+            Some(existing) => *existing = cinema,
+            None => self.cinemas.push(cinema),
+        }
+    }
+
+    pub fn save(&mut self, path: impl AsRef<Path>) -> Result<(), Box<dyn std::error::Error>> {
+        let path = path.as_ref();
+        if let Some(dir) = path.parent() {
+            std::fs::create_dir_all(dir)?;
+        }
+        self.generated_at = chrono::Local::now().to_rfc3339();
+        self.cinemas
+            .sort_by(|a, b| (&a.province, &a.name).cmp(&(&b.province, &b.name)));
+        std::fs::write(path, serde_json::to_string_pretty(self)?)?;
+        Ok(())
+    }
+
+    /// Sorted, de-duplicated list of provinces.
+    pub fn provinces(&self) -> Vec<String> {
+        let mut p: Vec<String> = self.cinemas.iter().map(|c| c.province.clone()).collect();
+        p.sort();
+        p.dedup();
+        p
+    }
+
+    pub fn cinemas_in(&self, province: &str) -> Vec<&Cinema> {
+        let mut c: Vec<&Cinema> = self
+            .cinemas
+            .iter()
+            .filter(|c| c.province == province)
+            .collect();
+        c.sort_by(|a, b| a.name.cmp(&b.name));
+        c
+    }
+
+    pub fn cinema(&self, id: &str) -> Option<&Cinema> {
+        self.cinemas.iter().find(|c| c.id == id)
+    }
+}
+
+/// Helper used by `main.rs`: builds a [`Cinema`] stamped with the current time.
+pub fn cinema(id: &str, name: &str, province: &str, films: &[Film]) -> Cinema {
+    Cinema {
+        id: id.to_string(),
+        name: name.to_string(),
+        province: province.to_string(),
+        updated_at: chrono::Local::now().to_rfc3339(),
+        films: films.to_vec(),
+    }
+}
