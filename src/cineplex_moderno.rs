@@ -122,23 +122,22 @@ impl CinemaScraper for CineplexModernoScraper {
 
         for id in film_ids {
             let film_url = format!("{}/film/{}?ref_date={}", self.base_url, id, ref_date);
-            let resp = match client
-                .get(&film_url)
-                .header(header::USER_AGENT, USER_AGENT)
-                .send()
-                .await
-            {
-                Ok(r) => r,
-                Err(_) => continue,
+            // Paced request: the site answers 429 to quick bursts.
+            let Some(body) = cinema_scrape::tickets18::get(client, &film_url, USER_AGENT).await
+            else {
+                continue;
             };
-            let resp = match resp.error_for_status() {
-                Ok(r) => r,
-                Err(_) => continue,
-            };
-            let body = match resp.text().await {
-                Ok(b) => b,
-                Err(_) => continue,
-            };
+            // Shows of every day of the week, not only today's.
+            // The page shows one day only: fetch the other days the film is on.
+            let week = cinema_scrape::tickets18::all_projections(
+                client,
+                &self.base_url,
+                &id,
+                &body,
+                USER_AGENT,
+            )
+            .await;
+
             let doc = Html::parse_document(&body);
 
             let title = {
@@ -216,7 +215,7 @@ impl CinemaScraper for CineplexModernoScraper {
                 }
             }
             fn looks_like_date_line(s: &str) -> bool {
-                (s.contains('/') && (s.contains("2026") || s.contains("2025")))
+                cinema_scrape::has_numeric_date(s)
                     || ((s.contains("February")
                         || s.contains("Febbraio")
                         || s.contains("March")
@@ -307,6 +306,9 @@ impl CinemaScraper for CineplexModernoScraper {
             } else {
                 Some(synopsis_parts.join("\n\n"))
             };
+            if !week.is_empty() {
+                showtimes = week;
+            }
             let showtimes = if showtimes.is_empty() {
                 None
             } else {
