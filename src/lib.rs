@@ -1,8 +1,12 @@
 use reqwest::Client;
 use rss::{Category, ChannelBuilder, ItemBuilder};
+use serde::{Deserialize, Serialize};
+
+pub mod data;
+pub mod schedule;
 
 /// Common film data structure that all scrapers should produce
-#[derive(Debug, Clone)]
+#[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Film {
     pub title: String,
     pub url: String,

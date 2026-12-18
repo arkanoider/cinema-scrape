@@ -33,6 +33,10 @@ So I built this. A simple scraper that monitors local cinemas -- the ones that s
 
 See [FEEDS.md](FEEDS.md) for full feed URLs and setup instructions.
 
+## Telegram bot
+
+The scraper also writes `docs/data/cinemas.json` (cinemas grouped by province, with films and showtimes). A Telegram bot reads it and lets users pick **province → cinema → today's films**. See [docs/TELEGRAM_BOT.md](docs/TELEGRAM_BOT.md) (in Italian) for setup.
+
 ## Tech stack
 
 - **Rust** (edition 2024) -- fast, safe, and reliable for long-running scrapers
