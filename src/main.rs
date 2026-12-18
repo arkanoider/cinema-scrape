@@ -47,6 +47,9 @@ enum Feed {
     VistaTheatre,
 }
 
+/// Cinemas scraped for the RSS feeds but not exported for the Telegram bot.
+const NOT_IN_BOT: [&str; 3] = ["cristallo-rassegne", "new-beverly", "vista"];
+
 #[derive(Parser)]
 struct Args {
     /// Generate only this feed (default: all feeds)
@@ -90,6 +93,11 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     // Structured export for the Telegram bot (merged with the existing file,
     // so running a single --feed keeps the other cinemas).
     let mut export = CinemaData::load_or_default(data::DATA_PATH);
+    // Still in the RSS feeds, but no longer offered by the bot. The file is
+    // merged across runs, so entries written by older runs are removed here.
+    for id in NOT_IN_BOT {
+        export.remove(id);
+    }
 
     const SPACE_NAME: &str = "The Space Cinema - Silea";
     const EDERA_NAME: &str = "Cinema Multisala Edera";
@@ -344,12 +352,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             ],
         )?;
         export.upsert(data::cinema(
-            "cristallo-rassegne",
-            "Cinema Cristallo Oderzo (rassegna)",
-            "Treviso",
-            &rassegne_films,
-        ));
-        export.upsert(data::cinema(
             "edera-rassegne",
             "Cinema Edera (rassegne)",
             "Treviso",
@@ -415,12 +417,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://thenewbev.com/schedule/",
             "Schedule and program for The New Beverly Cinema (Quentin Tarantino's revival theater in Los Angeles).",
         )?;
-        export.upsert(data::cinema(
-            "new-beverly",
-            "The New Beverly Cinema",
-            "Los Angeles",
-            &new_bev_films,
-        ));
 
         let new_bev_feed_path = new_bev_scraper.rss_filename();
         fs::write(&new_bev_feed_path, new_bev_rss_xml)?;
@@ -442,12 +438,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "https://www.vistatheaterhollywood.com/",
             "Now playing at Vista Theater Hollywood — 35mm and 70mm presentations.",
         )?;
-        export.upsert(data::cinema(
-            "vista",
-            "Vista Theater Hollywood",
-            "Los Angeles",
-            &vista_films,
-        ));
 
         let vista_feed_path = vista_scraper.rss_filename();
         fs::write(&vista_feed_path, vista_rss_xml)?;
