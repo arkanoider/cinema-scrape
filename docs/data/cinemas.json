@@ -1,19 +1,614 @@
 {
-  "generated_at": "2026-12-19T14:48:39.214716419+01:00",
+  "generated_at": "2026-12-19T16:56:50.531287030+01:00",
   "cinemas": [
+    {
+      "id": "italia-belluno",
+      "name": "Cinema Italia Belluno",
+      "province": "Belluno",
+      "updated_at": "2026-12-19T16:56:26.621761401+01:00",
+      "films": [
+        {
+          "title": "NELLA GIOIA E NEL DOLORE",
+          "url": "https://italiabelluno.18tickets.it/film/145010",
+          "poster_url": "https://cdn.18tickets.net/fvg/uploads/film/playbill/145010/standard_66009d99-a0e2-41a5-9393-9904c331b3db.jpg",
+          "cast": "Regia: Ferzan özpetek. Con: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mar...",
+          "release_date": "2026",
+          "running_time": 90,
+          "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nAdriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nNella Gioia e nel Dolore, il film di Ferzan Ozpetek, è la storia di una diva del cinema, di un gruppo di amici e del peso dei ricordi. Un racconto che attraversa il tempo e celebra la forza dell’amore e dell’amicizia, legami capaci di sopravvivere alle distanze, alle perdite e ai cambiamenti, continuando a esistere tra felicità, nostalgia e dolore.",
+          "showtimes": [
+            "Sabato 19/12/2026 ore 21:00",
+            "Domenica 20/12/2026 ore 14:00",
+            "Domenica 20/12/2026 ore 16:20",
+            "Domenica 20/12/2026 ore 18:40",
+            "Lunedì 21/12/2026 ore 16:20",
+            "Lunedì 21/12/2026 ore 18:40",
+            "Lunedì 21/12/2026 ore 21:00",
+            "Martedì 22/12/2026 ore 16:20",
+            "Martedì 22/12/2026 ore 18:40",
+            "Martedì 22/12/2026 ore 21:00",
+            "Mercoledì 23/12/2026 ore 16:20",
+            "Mercoledì 23/12/2026 ore 18:40",
+            "Mercoledì 23/12/2026 ore 21:00"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "21:00"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:00",
+                "16:20",
+                "18:40"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "16:20",
+                "18:40",
+                "21:00"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "16:20",
+                "18:40",
+                "21:00"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "16:20",
+                "18:40",
+                "21:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SUCCEDERA' QUESTA NOTTE",
+          "url": "https://italiabelluno.18tickets.it/film/149927",
+          "poster_url": "https://cdn.18tickets.net/fvg/uploads/film/playbill/149927/standard_a35e04ff-641a-484b-8d93-75859f983cd9.jpg",
+          "cast": "Regia: Nanni Moretti. Con: Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Ma...",
+          "release_date": "2026",
+          "running_time": 103,
+          "synopsis": "In un condominio, all’interno di quattro appartamenti, uomini e donne accomunati da solitudini, desideri inespressi e vuoti emotivi, ci mostrano la fragilità dei legami umani. Le loro storie si sfiorano, si intrecciano e si influenzano reciprocamente. Relazioni in cui ciascuno è alla ricerca di amore, appartenenza, redenzione o di una seconda possibilità.\n\nIn un condominio, all’interno di quattro appartamenti, uomini e donne accomunati da solitudini, desideri inespressi e vuoti emotivi, ci mostrano la fragilità dei legami umani. Le loro storie si sfiorano, si intrecciano e si influenzano reciprocamente. Relazioni in cui ciascuno è alla ricerca di amore, appartenenza, redenzione o di una seconda possibilità.\n\nUna storia d’amore intima e vibrante, tratta dal libro “Legami” di Eshkol Nevo: due vite che continuano a sfiorarsi, cercarsi e perdersi, sempre in bilico tra il desiderio e il momento giusto.",
+          "showtimes": [
+            "Sabato 19/12/2026 ore 19:10",
+            "Domenica 20/12/2026 ore 21:00"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "19:10"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "21:00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lumiere-belluno",
+      "name": "Cinema Lumière Belluno",
+      "province": "Belluno",
+      "updated_at": "2026-12-19T16:56:26.621556785+01:00",
+      "films": [
+        {
+          "title": "AVENGERS: DOOMSDAY",
+          "url": "https://cinemalumiere.it/avengers-doomsday/",
+          "poster_url": "https://cinemalumiere.it/wp-content/uploads/2026/11/Avengers-Doomsday-SF_Banner-01.jpg",
+          "cast": "Regia: Anthony Russo e Joe Russo. Cast: Chris Hemsworth, Vanessa Kirby, Anthony Macki...",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "sabato 19 Dicembre ore 14:50, 15:40, 19:00, 21:30, 22:15",
+            "domenica 20 Dicembre ore 14:50, 15:45, 18:15, 21:30, 22:15",
+            "martedì 22 Dicembre ore 17:15, 20:40",
+            "mercoledì 23 Dicembre ore 20:40, 21:40",
+            "giovedì 24 Dicembre ore 14:50, 15:45, 18:15, 21:30, 22:15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "14:50",
+                "15:40",
+                "19:00",
+                "21:30",
+                "22:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:50",
+                "15:45",
+                "18:15",
+                "21:30",
+                "22:15"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:15",
+                "20:40"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "20:40",
+                "21:40"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "14:50",
+                "15:45",
+                "18:15",
+                "21:30",
+                "22:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "DUNE – PARTE TRE",
+          "url": "https://cinemalumiere.it/dune-parte-tre/",
+          "poster_url": "https://cinemalumiere.it/wp-content/uploads/2026/07/Dune-P3-SF_Banner_TSR.jpg",
+          "cast": "Regia: Denis Villeneuve. Cast: Timothée Chalamet, Zendaya, Jason Momoa, Flor...",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "sabato 19 Dicembre ore 14:50, 18:15, 19:00, 22:15",
+            "domenica 20 Dicembre ore 15:00, 18:15, 19:00, 21:30",
+            "martedì 22 Dicembre ore 17:30, 21:30",
+            "mercoledì 23 Dicembre ore 17:30, 18:15",
+            "giovedì 24 Dicembre ore 15:00, 18:15, 19:00, 21:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "14:50",
+                "18:15",
+                "19:00",
+                "22:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "15:00",
+                "18:15",
+                "19:00",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:30",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "17:30",
+                "18:15"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "15:00",
+                "18:15",
+                "19:00",
+                "21:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "(V.O.S.) AVENGERS: DOOMSDAY – ORIGINAL VERSION (ENG)",
+          "url": "https://cinemalumiere.it/v-o-s-avengers-doomsday-original-version-eng/",
+          "poster_url": "https://cinemalumiere.it/wp-content/uploads/2026/12/Avengers-Doomsday-SF_Banner-VOS.jpg",
+          "cast": "Regia: Anthony Russo e Joe Russo. Cast: Chris Hemsworth, Vanessa Kirby, Anthony Macki...",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "martedì 22 Dicembre ore 21:40",
+            "mercoledì 23 Dicembre ore 17:15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-22",
+              "times": [
+                "21:40"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "17:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "(V.O.S.) DUNE: PART THREE – ORIGINAL VERSION (ENG)",
+          "url": "https://cinemalumiere.it/v-o-s-dune-part-three-original-version-eng/",
+          "poster_url": "https://cinemalumiere.it/wp-content/uploads/2026/12/DUNE-Part-THREE-SF_Banner-VOS.jpg",
+          "cast": "Regia: Denis Villeneuve. Cast: Timothée Chalamet, Zendaya, Jason Momoa, Flor...",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "martedì 22 Dicembre ore 18:15",
+            "mercoledì 23 Dicembre ore 21:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-22",
+              "times": [
+                "18:15"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "21:30"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "officinema",
+      "name": "Officinema Feltre",
+      "province": "Belluno",
+      "updated_at": "2026-12-19T16:56:26.621819842+01:00",
+      "films": [
+        {
+          "title": "DUNE – PARTE 3",
+          "url": "https://www.officinema.it/dune-3/",
+          "poster_url": "https://www.officinema.it/wp-content/uploads/213410_ppl.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "19 Dicembre 2026 ore 14:00",
+            "20 Dicembre 2026 ore 14:00",
+            "23 Dicembre 2026 ore 17:30",
+            "24 Dicembre 2026 ore 14:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "14:00"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:00"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "17:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "14:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "NELLA GIOIA E NEL DOLORE di F. OZPETEK",
+          "url": "https://www.officinema.it/gioia-dolore/",
+          "poster_url": "https://www.officinema.it/wp-content/uploads/dbb8cc74-9629-41e5-b600-3677a7ef1350.jpeg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "19 Dicembre 2026 ore 17:30",
+            "20 Dicembre 2026 ore 20:45",
+            "21 Dicembre 2026 ore 18:00",
+            "22 Dicembre 2026 ore 18:00",
+            "23 Dicembre 2026 ore 20:30",
+            "24 Dicembre 2026 ore 17:15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:30"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "20:45"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "18:00"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "18:00"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "17:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY",
+          "url": "https://www.officinema.it/avengers-doomsday/",
+          "poster_url": "https://www.officinema.it/wp-content/uploads/vqammehpyheh1.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "19 Dicembre 2026 ore 20:00, 22:30",
+            "20 Dicembre 2026 ore 17:30, 23:15",
+            "21 Dicembre 2026 ore 20:30",
+            "22 Dicembre 2026 ore 20:30",
+            "23 Dicembre 2026 ore 14:30",
+            "24 Dicembre 2026 ore 19:30",
+            "25 Dicembre 2026 ore 23:15",
+            "26 Dicembre 2026 ore 20:30",
+            "27 Dicembre 2026 ore 14:00"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "20:00",
+                "22:30"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "17:30",
+                "23:15"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "14:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "19:30"
+              ]
+            },
+            {
+              "date": "2026-12-25",
+              "times": [
+                "23:15"
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "times": [
+                "20:30"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "times": [
+                "14:00"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SALUTE! di A. Albanese e V. Raffaele",
+          "url": "https://www.officinema.it/salute-albanese-raffaele/",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "25 Dicembre 2026 ore 17:00",
+            "26 Dicembre 2026 ore 16:30",
+            "27 Dicembre 2026 ore 19:15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "17:00"
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "times": [
+                "16:30"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "times": [
+                "19:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "JUMANJI: OPEN WORLD con J. Black e D. Johnson",
+          "url": "https://www.officinema.it/jumanji-black-dwayne-johnson/",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "25 Dicembre 2026 ore 19:00",
+            "26 Dicembre 2026 ore 14:00",
+            "27 Dicembre 2026 ore 16:45"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "19:00"
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "times": [
+                "14:00"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "times": [
+                "16:45"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "BENTORNATI AL SUD con C. Bisio e A. Siani",
+          "url": "https://www.officinema.it/bentornati-siani-bisio/",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "25 Dicembre 2026 ore 21:00",
+            "26 Dicembre 2026 ore 18:30",
+            "27 Dicembre 2026 ore 21:00"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "21:00"
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "times": [
+                "18:30"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "times": [
+                "21:00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "berlinale",
       "name": "Berlinale",
       "province": "Berlino",
-      "updated_at": "2026-12-19T14:48:27.265963488+01:00",
+      "updated_at": "2026-12-19T16:56:38.232855803+01:00",
       "films": []
     },
     {
       "id": "porto-astra",
       "name": "Cinema Porto Astra",
       "province": "Padova",
-      "updated_at": "2026-12-19T14:48:18.380243482+01:00",
+      "updated_at": "2026-12-19T16:55:58.356710952+01:00",
       "films": [
+        {
+          "title": "Fjord",
+          "url": "https://portoastra.it/film/fjord",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/fjord.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "I Gheorghiu, una devota coppia rumeno-norvegese, si trasferiscono in un villaggio situato in un fiordo remoto, dove stringono amicizia con i vicini, gli Halberg. I loro figli si avvicinano nonostante le diverse educazioni ricevute. Quando l'adolescente Elia Gheorghiu si presenta a scuola con alcuni lividi sul corpo, la comunità si chiede se l'educazione tradizionale che i figli Gheorghiu ricevono dai genitori possa avere a che fare con la cosa.",
+          "showtimes": [
+            "Domenica  20/12 ore 10.30, 14.50",
+            "Martedì  22/12 ore 17.10, 20.10"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-20",
+              "times": [
+                "10:30",
+                "14:50"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:10",
+                "20:10"
+              ]
+            }
+          ]
+        },
         {
           "title": "Salute!",
           "url": "https://portoastra.it/film/salute",
@@ -35,6 +630,72 @@
           ]
         },
         {
+          "title": "Dune - Parte Tre",
+          "url": "https://portoastra.it/film/dune-parte-tre",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/dunepartetre.jpg",
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Ora spietato Imperatore, Paul deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato da visioni del crollo imperiale e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, con Chani al centro del mistero che si va svelando. Mentre la ribellione cova e i nemici si stringono intorno a lui, Paul dovrà confrontarsi con il vero costo del potere e con il destino delle persone che ama di più.",
+          "showtimes": [
+            "Sabato  19/12 ore 15.15, 17.45, 18.15, 20.50, 21.15",
+            "Domenica  20/12 ore 14.30, 17.30, 17.45, 20.50, 21.15",
+            "Lunedì  21/12 ore 17.15, 17.30, 20.15, 20.45",
+            "Martedì  22/12 ore 17.15, 17.30, 20.15, 20.45",
+            "Mercoledì  23/12 ore 16.15, 17.15, 19.00, 20.45, 22.00"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "15:15",
+                "17:45",
+                "18:15",
+                "20:50",
+                "21:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:30",
+                "17:30",
+                "17:45",
+                "20:50",
+                "21:15"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:15",
+                "17:30",
+                "20:15",
+                "20:45"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:15",
+                "17:30",
+                "20:15",
+                "20:45"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "16:15",
+                "17:15",
+                "19:00",
+                "20:45",
+                "22:00"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Succederà questa notte",
           "url": "https://portoastra.it/film/succedera-questa-notte",
           "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/succederaquestanotte.jpg",
@@ -43,7 +704,7 @@
           "running_time": null,
           "synopsis": "Io ti aspetto, tutto il tempo che vuoi. Ma succederà prima o poi?",
           "showtimes": [
-            "Sabato  19/12 ore 14.55, 17.10, 20.10, 22.20",
+            "Sabato  19/12 ore 17.10, 20.10, 22.20",
             "Domenica  20/12 ore 10.50, 14.35, 16.50, 19.00, 21.20",
             "Lunedì  21/12 ore 17.10, 20.10",
             "Mercoledì  23/12 ore 17.15, 20.10"
@@ -52,7 +713,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "14:55",
                 "17:10",
                 "20:10",
                 "22:20"
@@ -143,100 +803,6 @@
           ]
         },
         {
-          "title": "Hexe - Il Regno delle Streghe",
-          "url": "https://portoastra.it/film/hexe-il-regno-delle-streghe",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/06/hexeilregnodellestreghe.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Billie è un’adolescente impulsiva e anticonformista che vive con la prudente madre Alice. Quando scatena accidentalmente dei poteri magici, viene catapultata nel regno di Hexe, dove incontra Ms. Quill ed Elias Quire. Nel corso di un viaggio ricco di sorprese, Billie scopre segreti di famiglia destinati a cambiare per sempre il mondo delle streghe.",
-          "showtimes": [
-            "Sabato  19/12 ore 14.40",
-            "Domenica  20/12 ore 11.00, 14.40"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "14:40"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "11:00",
-                "14:40"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Dune - Parte Tre",
-          "url": "https://portoastra.it/film/dune-parte-tre",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/dunepartetre.jpg",
-          "cast": null,
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Ora spietato Imperatore, Paul deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato da visioni del crollo imperiale e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, con Chani al centro del mistero che si va svelando. Mentre la ribellione cova e i nemici si stringono intorno a lui, Paul dovrà confrontarsi con il vero costo del potere e con il destino delle persone che ama di più.",
-          "showtimes": [
-            "Sabato  19/12 ore 15.15, 17.45, 18.15, 20.50, 21.15",
-            "Domenica  20/12 ore 14.30, 17.30, 17.45, 20.50, 21.15",
-            "Lunedì  21/12 ore 17.15, 17.30, 20.15, 20.45",
-            "Martedì  22/12 ore 17.15, 17.30, 20.15, 20.45",
-            "Mercoledì  23/12 ore 16.15, 17.15, 19.00, 20.45, 22.00"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "15:15",
-                "17:45",
-                "18:15",
-                "20:50",
-                "21:15"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "14:30",
-                "17:30",
-                "17:45",
-                "20:50",
-                "21:15"
-              ]
-            },
-            {
-              "date": "2026-12-21",
-              "times": [
-                "17:15",
-                "17:30",
-                "20:15",
-                "20:45"
-              ]
-            },
-            {
-              "date": "2026-12-22",
-              "times": [
-                "17:15",
-                "17:30",
-                "20:15",
-                "20:45"
-              ]
-            },
-            {
-              "date": "2026-12-23",
-              "times": [
-                "16:15",
-                "17:15",
-                "19:00",
-                "20:45",
-                "22:00"
-              ]
-            }
-          ]
-        },
-        {
           "title": "Nella gioia e nel dolore",
           "url": "https://portoastra.it/film/nella-gioia-e-nel-dolore",
           "poster_url": "https://appalcinema.it/wp-content/uploads/2026/07/nellagioiaeneldolore.jpg",
@@ -302,7 +868,7 @@
           "running_time": null,
           "synopsis": "Gli amati eroi provenienti da tre universi distinti si troveranno su una rotta di collisione letale e dovranno affrontare una minaccia esistenziale senza precedenti.",
           "showtimes": [
-            "Sabato  19/12 ore 14.45, 17.00, 18.00, 20.30, 21.30",
+            "Sabato  19/12 ore 17.00, 18.00, 20.30, 21.30",
             "Domenica  20/12 ore 14.45, 17.00, 18.00, 20.30, 21.30",
             "Lunedì  21/12 ore 17.00, 17.45, 20.30, 21.00",
             "Martedì  22/12 ore 17.00, 17.45, 20.30, 21.00",
@@ -312,7 +878,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "14:45",
                 "17:00",
                 "18:00",
                 "20:30",
@@ -359,37 +924,22 @@
           ]
         },
         {
-          "title": "Fjord",
-          "url": "https://portoastra.it/film/fjord",
-          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/10/fjord.jpg",
+          "title": "Hexe - Il Regno delle Streghe",
+          "url": "https://portoastra.it/film/hexe-il-regno-delle-streghe",
+          "poster_url": "https://appalcinema.it/wp-content/uploads/2026/06/hexeilregnodellestreghe.jpg",
           "cast": null,
           "release_date": null,
           "running_time": null,
-          "synopsis": "I Gheorghiu, una devota coppia rumeno-norvegese, si trasferiscono in un villaggio situato in un fiordo remoto, dove stringono amicizia con i vicini, gli Halberg. I loro figli si avvicinano nonostante le diverse educazioni ricevute. Quando l'adolescente Elia Gheorghiu si presenta a scuola con alcuni lividi sul corpo, la comunità si chiede se l'educazione tradizionale che i figli Gheorghiu ricevono dai genitori possa avere a che fare con la cosa.",
+          "synopsis": "Billie è un’adolescente impulsiva e anticonformista che vive con la prudente madre Alice. Quando scatena accidentalmente dei poteri magici, viene catapultata nel regno di Hexe, dove incontra Ms. Quill ed Elias Quire. Nel corso di un viaggio ricco di sorprese, Billie scopre segreti di famiglia destinati a cambiare per sempre il mondo delle streghe.",
           "showtimes": [
-            "Sabato  19/12 ore 14.50",
-            "Domenica  20/12 ore 10.30, 14.50",
-            "Martedì  22/12 ore 17.10, 20.10"
+            "Domenica  20/12 ore 11.00, 14.40"
           ],
           "shows": [
             {
-              "date": "2026-12-19",
-              "times": [
-                "14:50"
-              ]
-            },
-            {
               "date": "2026-12-20",
               "times": [
-                "10:30",
-                "14:50"
-              ]
-            },
-            {
-              "date": "2026-12-22",
-              "times": [
-                "17:10",
-                "20:10"
+                "11:00",
+                "14:40"
               ]
             }
           ]
@@ -400,14 +950,14 @@
       "id": "rex-padova",
       "name": "Cinema Rex Padova",
       "province": "Padova",
-      "updated_at": "2026-12-19T14:48:18.380208599+01:00",
+      "updated_at": "2026-12-19T16:55:58.356663906+01:00",
       "films": []
     },
     {
       "id": "cineplex-moderno",
       "name": "Cineplex Moderno Due Carrare",
       "province": "Padova",
-      "updated_at": "2026-12-19T14:48:18.380364063+01:00",
+      "updated_at": "2026-12-19T16:55:58.356912077+01:00",
       "films": [
         {
           "title": "AVENGERS DOOMSDAY",
@@ -418,10 +968,6 @@
           "running_time": 151,
           "synopsis": "Con il Multiverso sull'orlo del collasso, gli Avengers tornano a riunirsi per affrontare la minaccia definitiva: lo spietato Victor Von Doom. Un'epica e disperata battaglia per salvare ogni dimensione conosciuta sta per iniziare. L'atteso e monumentale evento cinematografico destinato a sconvolgere per sempre l'Universo Marvel.\n\nCon il Multiverso sull'orlo del collasso, gli Avengers tornano a riunirsi per affrontare la minaccia definitiva: lo spietato Victor Von Doom. Un'epica e disperata battaglia per salvare ogni dimensione conosciuta sta per iniziare. L'atteso e monumentale evento cinematografico destinato a sconvolgere per sempre l'Universo Marvel.\n\nVivi la piena esperienza dell'Infinity Vision nelle nostre sale 1, 2 e 3!",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:00",
-            "Sabato 19/12/2026 ore 15:15",
-            "Sabato 19/12/2026 ore 15:45",
-            "Sabato 19/12/2026 ore 16:15",
             "Sabato 19/12/2026 ore 17:30",
             "Sabato 19/12/2026 ore 17:45",
             "Sabato 19/12/2026 ore 18:15",
@@ -548,10 +1094,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "15:00",
-                "15:15",
-                "15:45",
-                "16:15",
                 "17:30",
                 "17:45",
                 "18:15",
@@ -733,7 +1275,6 @@
           "running_time": 140,
           "synopsis": "Imperatore dell'universo, Paul Atreides è ormai prigioniero del proprio potere assoluto. Mentre una sanguinosa guerra santa brucia la galassia in suo nome, nemici occulti tramano nell'ombra per annientarlo. L'epico e tragico atto finale di Denis Villeneuve, dove il destino minaccia di schiacciare per sempre il mito del Messia.\n\nImperatore dell'universo, Paul Atreides è ormai prigioniero del proprio potere assoluto. Mentre una sanguinosa guerra santa brucia la galassia in suo nome, nemici occulti tramano nell'ombra per annientarlo. L'epico e tragico atto finale di Denis Villeneuve, dove il destino minaccia di schiacciare per sempre il mito del Messia.",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:30",
             "Sabato 19/12/2026 ore 17:20",
             "Sabato 19/12/2026 ore 18:30",
             "Sabato 19/12/2026 ore 20:10",
@@ -767,7 +1308,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "15:30",
                 "17:20",
                 "18:30",
                 "20:10",
@@ -872,7 +1412,6 @@
           "running_time": 116,
           "synopsis": "Un'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.\n\nUn'emozionante storia di fantasmi ambientata nella Londra di Dickens, che segue il viaggio soprannaturale di un uomo per affrontare il suo passato, presente e futuro mentre lotta per una seconda possibilità di redenzione.",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:10",
             "Domenica 20/12/2026 ore 10:30",
             "Domenica 20/12/2026 ore 15:11",
             "Lunedì 21/12/2026 ore 11:05",
@@ -880,12 +1419,6 @@
             "Mercoledì 23/12/2026 ore 11:05"
           ],
           "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "15:10"
-              ]
-            },
             {
               "date": "2026-12-20",
               "times": [
@@ -944,6 +1477,7 @@
           "showtimes": [
             "Sabato 19/12/2026 ore 20:55",
             "Domenica 20/12/2026 ore 10:31",
+            "Domenica 20/12/2026 ore 21:00",
             "Lunedì 21/12/2026 ore 11:30",
             "Martedì 22/12/2026 ore 11:30",
             "Mercoledì 23/12/2026 ore 11:30"
@@ -958,7 +1492,8 @@
             {
               "date": "2026-12-20",
               "times": [
-                "10:31"
+                "10:31",
+                "21:00"
               ]
             },
             {
@@ -1312,106 +1847,57 @@
       "id": "multi-astra",
       "name": "Multi Astra Padova",
       "province": "Padova",
-      "updated_at": "2026-12-19T14:48:18.380622864+01:00",
+      "updated_at": "2026-12-19T16:55:58.357395654+01:00",
       "films": [
         {
-          "title": "Scrooge e gli spiriti del Natale",
-          "url": "https://multiastra.it/film/scrooge-e-gli-spiriti-del-natale",
-          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/10/scroogeeglispiritidelnatale.jpg",
-          "cast": "Regia: Ti West. Attori: Johnny Depp, Rupert Grint, Andrea Riseborough. Genere: Fantasy, Drammatico",
+          "title": "Nella gioia e nel dolore",
+          "url": "https://multiastra.it/film/nella-gioia-e-nel-dolore",
+          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/nellagioiaeneldolore.jpg",
+          "cast": "Regia: Ferzan Ozpetek. Attori: Vanessa Scalera, Sabrina Ferilli, Luca Argentero. Genere: Drammatico",
           "release_date": null,
           "running_time": null,
-          "synopsis": "Nella Londra di Charles Dickens, un uomo intraprende uno straordinario viaggio soprannaturale che lo costringe a confrontarsi con il proprio passato, il presente e il futuro. Guidato da misteriose presenze, dovrà fare i conti con i suoi errori e trovare la possibilità di una seconda occasione e della redenzione.",
+          "synopsis": "Una diva del cinema, un gruppo di amici e il potere dei ricordi si intrecciano in una storia che celebra l'amore e l'amicizia, capaci di resistere al tempo, tra gioie e dolori.",
           "showtimes": [
-            "Martedì  22/12 ore 17.00, 20.30"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-22",
-              "times": [
-                "17:00",
-                "20:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Il caso Marie-Claire",
-          "url": "https://multiastra.it/film/il-caso-marie-claire",
-          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/ilcasomarieclaire.jpg",
-          "cast": "Regia: Lauriane Escaffre, Yvonnick Muller. Attori: Charlotte Gainsbourg, Cécile de France, Grégory Gadebois. Genere: Drammatico",
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, viene accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocata, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
-          "showtimes": [
-            "Sabato  19/12 ore 15.30",
-            "Domenica  20/12 ore 15.30"
+            "Sabato  19/12 ore 17.10, 20.00",
+            "Domenica  20/12 ore 15.15, 17.10, 20.00",
+            "Lunedì  21/12 ore 20.00",
+            "Martedì  22/12 ore 17.15, 20.00",
+            "Mercoledì  23/12 ore 17.00, 20.00"
           ],
           "shows": [
             {
               "date": "2026-12-19",
               "times": [
-                "15:30"
+                "17:10",
+                "20:00"
               ]
             },
             {
               "date": "2026-12-20",
               "times": [
-                "15:30"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Succederà questa notte",
-          "url": "https://multiastra.it/film/succedera-questa-notte",
-          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/succederaquestanotte.jpg",
-          "cast": "Regia: Nanni Moretti. Attori: Louis Garrel, Jasmine Trinca, Elena Lietti. Genere: Drammatico",
-          "release_date": null,
-          "running_time": null,
-          "synopsis": "Io ti aspetto, tutto il tempo che vuoi. Ma succederà prima o poi?",
-          "showtimes": [
-            "Sabato  19/12 ore 15.00, 18.00, 20.30",
-            "Domenica  20/12 ore 15.00, 18.00, 20.30",
-            "Lunedì  21/12 ore 20.30",
-            "Martedì  22/12 ore 17.30, 20.15",
-            "Mercoledì  23/12 ore 17.30, 20.30"
-          ],
-          "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "15:00",
-                "18:00",
-                "20:30"
-              ]
-            },
-            {
-              "date": "2026-12-20",
-              "times": [
-                "15:00",
-                "18:00",
-                "20:30"
+                "15:15",
+                "17:10",
+                "20:00"
               ]
             },
             {
               "date": "2026-12-21",
               "times": [
-                "20:30"
+                "20:00"
               ]
             },
             {
               "date": "2026-12-22",
               "times": [
-                "17:30",
-                "20:15"
+                "17:15",
+                "20:00"
               ]
             },
             {
               "date": "2026-12-23",
               "times": [
-                "17:30",
-                "20:30"
+                "17:00",
+                "20:00"
               ]
             }
           ]
@@ -1461,55 +1947,95 @@
           ]
         },
         {
-          "title": "Nella gioia e nel dolore",
-          "url": "https://multiastra.it/film/nella-gioia-e-nel-dolore",
-          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/nellagioiaeneldolore.jpg",
-          "cast": "Regia: Ferzan Ozpetek. Attori: Vanessa Scalera, Sabrina Ferilli, Luca Argentero. Genere: Drammatico",
+          "title": "Scrooge e gli spiriti del Natale",
+          "url": "https://multiastra.it/film/scrooge-e-gli-spiriti-del-natale",
+          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/10/scroogeeglispiritidelnatale.jpg",
+          "cast": "Regia: Ti West. Attori: Johnny Depp, Rupert Grint, Andrea Riseborough. Genere: Fantasy, Drammatico",
           "release_date": null,
           "running_time": null,
-          "synopsis": "Una diva del cinema, un gruppo di amici e il potere dei ricordi si intrecciano in una storia che celebra l'amore e l'amicizia, capaci di resistere al tempo, tra gioie e dolori.",
+          "synopsis": "Nella Londra di Charles Dickens, un uomo intraprende uno straordinario viaggio soprannaturale che lo costringe a confrontarsi con il proprio passato, il presente e il futuro. Guidato da misteriose presenze, dovrà fare i conti con i suoi errori e trovare la possibilità di una seconda occasione e della redenzione.",
           "showtimes": [
-            "Sabato  19/12 ore 15.15, 17.10, 20.00",
-            "Domenica  20/12 ore 15.15, 17.10, 20.00",
-            "Lunedì  21/12 ore 20.00",
-            "Martedì  22/12 ore 17.15, 20.00",
-            "Mercoledì  23/12 ore 17.00, 20.00"
+            "Martedì  22/12 ore 17.00, 20.30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:00",
+                "20:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Il caso Marie-Claire",
+          "url": "https://multiastra.it/film/il-caso-marie-claire",
+          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/ilcasomarieclaire.jpg",
+          "cast": "Regia: Lauriane Escaffre, Yvonnick Muller. Attori: Charlotte Gainsbourg, Cécile de France, Grégory Gadebois. Genere: Drammatico",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, viene accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocata, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
+          "showtimes": [
+            "Domenica  20/12 ore 15.30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-20",
+              "times": [
+                "15:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Succederà questa notte",
+          "url": "https://multiastra.it/film/succedera-questa-notte",
+          "poster_url": "http://appalcinema.it/wp-content/uploads/2026/07/succederaquestanotte.jpg",
+          "cast": "Regia: Nanni Moretti. Attori: Louis Garrel, Jasmine Trinca, Elena Lietti. Genere: Drammatico",
+          "release_date": null,
+          "running_time": null,
+          "synopsis": "Io ti aspetto, tutto il tempo che vuoi. Ma succederà prima o poi?",
+          "showtimes": [
+            "Sabato  19/12 ore 18.00, 20.30",
+            "Domenica  20/12 ore 15.00, 18.00, 20.30",
+            "Lunedì  21/12 ore 20.30",
+            "Martedì  22/12 ore 17.30, 20.15",
+            "Mercoledì  23/12 ore 17.30, 20.30"
           ],
           "shows": [
             {
               "date": "2026-12-19",
               "times": [
-                "15:15",
-                "17:10",
-                "20:00"
+                "18:00",
+                "20:30"
               ]
             },
             {
               "date": "2026-12-20",
               "times": [
-                "15:15",
-                "17:10",
-                "20:00"
+                "15:00",
+                "18:00",
+                "20:30"
               ]
             },
             {
               "date": "2026-12-21",
               "times": [
-                "20:00"
+                "20:30"
               ]
             },
             {
               "date": "2026-12-22",
               "times": [
-                "17:15",
-                "20:00"
+                "17:30",
+                "20:15"
               ]
             },
             {
               "date": "2026-12-23",
               "times": [
-                "17:00",
-                "20:00"
+                "17:30",
+                "20:30"
               ]
             }
           ]
@@ -1520,7 +2046,7 @@
       "id": "cinemazero",
       "name": "Cinemazero Pordenone",
       "province": "Pordenone",
-      "updated_at": "2026-12-19T14:43:36.126520561+01:00",
+      "updated_at": "2026-12-19T16:50:49.584599533+01:00",
       "films": [
         {
           "title": "I swear – è piú forte di me",
@@ -1993,13 +2519,13 @@
           "showtimes": [
             "1926 del Gray:",
             "28 Lun 20:45",
-            "19 Sab 14:35"
+            "19 Sab 15:57"
           ],
           "shows": [
             {
               "date": "2026-12-19",
               "times": [
-                "14:35"
+                "15:57"
               ]
             },
             {
@@ -2056,14 +2582,14 @@
       "id": "edera-rassegne",
       "name": "Cinema Edera (rassegne)",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:48:27.054119978+01:00",
+      "updated_at": "2026-12-19T16:56:38.043106091+01:00",
       "films": []
     },
     {
       "id": "edera",
       "name": "Cinema Multisala Edera",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:43:36.126061702+01:00",
+      "updated_at": "2026-12-19T16:50:49.584149535+01:00",
       "films": [
         {
           "title": "IL CASO MARIE-CLAIRE",
@@ -2425,7 +2951,7 @@
       "id": "manzoni",
       "name": "Cinema Multisala Manzoni",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:43:36.126275388+01:00",
+      "updated_at": "2026-12-19T16:50:49.584366817+01:00",
       "films": [
         {
           "title": "Hexe - Il regno delle streghe",
@@ -2632,7 +3158,7 @@
       "id": "cinergia",
       "name": "Cinergia Conegliano",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:43:36.126380516+01:00",
+      "updated_at": "2026-12-19T16:50:49.584469955+01:00",
       "films": [
         {
           "title": "(3D) AVENGERS: DOOMSDAY",
@@ -2695,18 +3221,11 @@
           "cast": "Con: Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Ma...",
           "release_date": null,
           "running_time": 103,
-          "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.\n\nA Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+          "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.\n\nA Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.\n\nNon sono presenti spettacoli nella data selezionata, viene mostrata la prima data disponibile",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:15",
             "Domenica 20/12/2026 ore 21:40"
           ],
           "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "15:15"
-              ]
-            },
             {
               "date": "2026-12-20",
               "times": [
@@ -2799,7 +3318,6 @@
           "running_time": 135,
           "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.\n\nAdriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
           "showtimes": [
-            "Sabato 19/12/2026 ore 16:20",
             "Sabato 19/12/2026 ore 19:10",
             "Sabato 19/12/2026 ore 22:00",
             "Domenica 20/12/2026 ore 15:00",
@@ -2816,7 +3334,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "16:20",
                 "19:10",
                 "22:00"
               ]
@@ -2861,7 +3378,6 @@
           "running_time": 140,
           "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.\n\nPaul Atreides è diventato Imperatore dell’universo. Il suo dominio è però minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:20",
             "Sabato 19/12/2026 ore 18:25",
             "Sabato 19/12/2026 ore 21:30",
             "Domenica 20/12/2026 ore 14:40",
@@ -2877,7 +3393,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "15:20",
                 "18:25",
                 "21:30"
               ]
@@ -2921,8 +3436,6 @@
           "running_time": 151,
           "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.\n\nGli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
           "showtimes": [
-            "Sabato 19/12/2026 ore 15:30",
-            "Sabato 19/12/2026 ore 16:30",
             "Sabato 19/12/2026 ore 18:40",
             "Sabato 19/12/2026 ore 19:40",
             "Sabato 19/12/2026 ore 21:50",
@@ -2948,8 +3461,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "15:30",
-                "16:30",
                 "18:40",
                 "19:40",
                 "21:50"
@@ -3020,14 +3531,14 @@
       "id": "pizzuti",
       "name": "Circolo Enrico Pizzuti",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:48:27.054162872+01:00",
+      "updated_at": "2026-12-19T16:56:38.043144340+01:00",
       "films": []
     },
     {
       "id": "space-silea",
       "name": "The Space Cinema - Silea",
       "province": "Treviso",
-      "updated_at": "2026-12-19T14:43:36.125315422+01:00",
+      "updated_at": "2026-12-19T16:50:49.583390739+01:00",
       "films": [
         {
           "title": "AVENGERS: DOOMSDAY",
@@ -3038,10 +3549,6 @@
           "running_time": 151,
           "synopsis": "Avengers: Doomsday segna l'attesissimo ritorno in sala dei supereroi vendicatori più amati dell'universo Marvel. I registi Anthony e Joe Russo firmano un nuovo, spettacolare capitolo cinematografico, pronto a ridefinire le sorti del franchise con battaglie epiche, nuovi nemici e colpi di scena indimenticabili.",
           "showtimes": [
-            "19 Dicembre 2026 ore 14:30 - 17:36",
-            "19 Dicembre 2026 ore 15:00 - 18:06",
-            "19 Dicembre 2026 ore 15:15 - 18:21",
-            "19 Dicembre 2026 ore 16:10 - 19:16",
             "19 Dicembre 2026 ore 17:00 - 20:06",
             "19 Dicembre 2026 ore 17:40 - 20:46",
             "19 Dicembre 2026 ore 18:00 - 21:06",
@@ -3216,10 +3723,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "14:30",
-                "15:00",
-                "15:15",
-                "16:10",
                 "17:00",
                 "17:40",
                 "18:00",
@@ -3432,7 +3935,6 @@
           "running_time": 140,
           "synopsis": "Dune - Parte Tre: l'epico e attesissimo nuovo capitolo della saga arriva sul grande schermo con un cast stellare (Timothée Chalamet, Zendaya, Florence Pugh, Jason Momoa, Anya Taylor-Joy, Robert Pattinson e Javier Bardem).",
           "showtimes": [
-            "19 Dicembre 2026 ore 15:30 - 18:35",
             "19 Dicembre 2026 ore 17:30 - 20:35",
             "19 Dicembre 2026 ore 18:30 - 21:35",
             "19 Dicembre 2026 ore 20:45 - 23:50",
@@ -3483,7 +3985,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "15:30",
                 "17:30",
                 "18:30",
                 "20:45",
@@ -3633,7 +4134,6 @@
           "running_time": 136,
           "synopsis": "Dal 17 dicembre arriva al cinema Nella gioia e nel dolore, il nuovo e attesissimo film diretto da Ferzan Ozpetek, impreziosito da un cast corale d'eccezione che include Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Angel Silvestre, Mara Venier, Geppi Cucciari, Milena Vukotic e la partecipazione straordinaria di Amanda Lear. La pellicola segue le vicende di Adriana Parigi, una diva del cinema amata dal pubblico e circondata da affetti profondi. Tra un gruppo di amici fidati, un matrimonio trasformatosi negli anni e un amore passionale e nascosto mai vissuto appieno, la sua vita emotiva tocca l'apice. Eppure, proprio al culmine della sua carriera, Adriana inizia lentamente a sgretolarsi. ",
           "showtimes": [
-            "19 Dicembre 2026 ore 14:50 - 17:41",
             "19 Dicembre 2026 ore 17:15 - 20:06",
             "19 Dicembre 2026 ore 20:30 - 23:21",
             "20 Dicembre 2026 ore 00:05 - 02:56",
@@ -3661,7 +4161,6 @@
             {
               "date": "2026-12-19",
               "times": [
-                "14:50",
                 "17:15",
                 "20:30"
               ]
@@ -3749,18 +4248,11 @@
           "running_time": 109,
           "synopsis": "Hexe: Il Regno delle Streghe presenta Billie, un’adolescente impulsiva e anticonformista, e sua madre Alice, una donna molto prudente. Quando Billie scatena accidentalmente dei segreti poteri magici, viene catapultata fuori dalla periferia in cui vive in un regno magico chiamato Hexe, dove viene accolta da Ms. Quill e da Elias Quire. ",
           "showtimes": [
-            "19 Dicembre 2026 ore 14:30 - 16:54",
             "20 Dicembre 2026 ore 16:55 - 19:19",
             "23 Dicembre 2026 ore 12:10 - 14:34",
             "24 Dicembre 2026 ore 10:50 - 13:14"
           ],
           "shows": [
-            {
-              "date": "2026-12-19",
-              "times": [
-                "14:30"
-              ]
-            },
             {
               "date": "2026-12-20",
               "times": [
@@ -3937,8 +4429,588 @@
       "id": "ariston-trieste",
       "name": "Cinema Ariston Trieste",
       "province": "Trieste",
-      "updated_at": "2026-12-19T14:48:18.716165516+01:00",
+      "updated_at": "2026-12-19T16:56:27.216877633+01:00",
       "films": []
+    },
+    {
+      "id": "metropolis",
+      "name": "Metropolis Bassano del Grappa",
+      "province": "Vicenza",
+      "updated_at": "2026-12-19T16:56:26.886223036+01:00",
+      "films": [
+        {
+          "title": "Dune - parte tre",
+          "url": "https://www.metropoliscinemas.it/eventi/dune-parte-tre-1764",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 17:15, 17:40, 19:40, 22:15",
+            "Domenica 20 Dicembre ore 14:30, 16:45, 17:30, 19:40, 21:50",
+            "Lunedì 21 Dicembre ore 17:45, 20:45, 21:30",
+            "Martedì 22 Dicembre ore 17:45, 20:45, 21:30 (VOS)",
+            "Mercoledì 23 Dicembre ore 15:00, 17:45 (VOS), 20:45, 21:50"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:15",
+                "17:40",
+                "19:40",
+                "22:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:30",
+                "16:45",
+                "17:30",
+                "19:40",
+                "21:50"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:45",
+                "20:45",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:45",
+                "20:45",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "15:00",
+                "17:45",
+                "20:45",
+                "21:50"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hunger games - l'alba sulla mietitura",
+          "url": "https://www.metropoliscinemas.it/eventi/hunger-games-l-alba-sulla-mietitura-1834",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 17:15",
+            "Domenica 20 Dicembre ore 17:15",
+            "Lunedì 21 Dicembre ore 19:40",
+            "Martedì 22 Dicembre ore 19:40",
+            "Mercoledì 23 Dicembre ore 19:25"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "17:15"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "19:40"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "19:40"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "19:25"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nella gioia e nel dolore",
+          "url": "https://www.metropoliscinemas.it/eventi/nella-gioia-e-nel-dolore-1836",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 17:20, 20:35, 21:30",
+            "Domenica 20 Dicembre ore 14:50, 17:00, 20:25, 21:30",
+            "Lunedì 21 Dicembre ore 17:30, 20:15",
+            "Martedì 22 Dicembre ore 17:30, 20:15",
+            "Mercoledì 23 Dicembre ore 15:00, 17:30, 20:15, 21:50",
+            "Giovedì 24 Dicembre ore 15:00, 17:45, 20:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:20",
+                "20:35",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:50",
+                "17:00",
+                "20:25",
+                "21:30"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:30",
+                "20:15"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:30",
+                "20:15"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "15:00",
+                "17:30",
+                "20:15",
+                "21:50"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "15:00",
+                "17:45",
+                "20:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hexe: il regno delle streghe",
+          "url": "https://www.metropoliscinemas.it/eventi/hexe-il-regno-delle-streghe-1745",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 17:25",
+            "Domenica 20 Dicembre ore 14:30, 17:25",
+            "Lunedì 21 Dicembre ore 17:25",
+            "Martedì 22 Dicembre ore 17:25",
+            "Mercoledì 23 Dicembre ore 15:05, 17:20, 19:30",
+            "Giovedì 24 Dicembre ore 15:15, 17:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:25"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:30",
+                "17:25"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:25"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:25"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "15:05",
+                "17:20",
+                "19:30"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "15:15",
+                "17:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Avengers: doomsday",
+          "url": "https://www.metropoliscinemas.it/eventi/avengers-doomsday-1744",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 17:45, 18:15, 20:45, 21:30, 22:35",
+            "Domenica 20 Dicembre ore 14:45, 15:00, 17:45, 18:15, 20:45, 21:30, 22:05",
+            "Lunedì 21 Dicembre ore 17:30, 18:30, 20:30, 21:45 (VOS)",
+            "Martedì 22 Dicembre ore 17:30, 18:30, 20:30, 21:45, 22:05",
+            "Mercoledì 23 Dicembre ore 15:00, 18:15, 20:45 (VOS), 21:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "17:45",
+                "18:15",
+                "20:45",
+                "21:30",
+                "22:35"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:45",
+                "15:00",
+                "17:45",
+                "18:15",
+                "20:45",
+                "21:30",
+                "22:05"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:30",
+                "18:30",
+                "20:30",
+                "21:45"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:30",
+                "18:30",
+                "20:30",
+                "21:45",
+                "22:05"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "15:00",
+                "18:15",
+                "20:45",
+                "21:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Se domani non torno",
+          "url": "https://www.metropoliscinemas.it/eventi/se-domani-non-torno-1856",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 20:00",
+            "Domenica 20 Dicembre ore 19:40",
+            "Lunedì 21 Dicembre ore 17:20, 19:30",
+            "Martedì 22 Dicembre ore 17:20, 19:30",
+            "Mercoledì 23 Dicembre ore 19:35"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "20:00"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "19:40"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:20",
+                "19:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:20",
+                "19:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "19:35"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Succedera' questa notte",
+          "url": "https://www.metropoliscinemas.it/eventi/succedera-questa-notte-1889",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 20:15",
+            "Domenica 20 Dicembre ore 15:05",
+            "Lunedì 21 Dicembre ore 17:30",
+            "Martedì 22 Dicembre ore 17:30",
+            "Mercoledì 23 Dicembre ore 15:00, 17:15",
+            "Giovedì 24 Dicembre ore 18:15"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "20:15"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "15:05"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "17:30"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "17:30"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "15:00",
+                "17:15"
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "times": [
+                "18:15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Scrooge e gli spiriti del natale",
+          "url": "https://www.metropoliscinemas.it/eventi/scrooge-e-gli-spiriti-del-natale-1833",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Sabato 19 Dicembre ore 22:35",
+            "Domenica 20 Dicembre ore 19:45",
+            "Lunedì 21 Dicembre ore 19:45, 22:10",
+            "Martedì 22 Dicembre ore 19:45",
+            "Mercoledì 23 Dicembre ore 17:00, 22:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-19",
+              "times": [
+                "22:35"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "times": [
+                "19:45"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "times": [
+                "19:45",
+                "22:10"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "times": [
+                "19:45"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "times": [
+                "17:00",
+                "22:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ti presento i fotter",
+          "url": "https://www.metropoliscinemas.it/eventi/ti-presento-i-fotter-1835",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Domenica 20 Dicembre ore 14:45"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-20",
+              "times": [
+                "14:45"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Salute!",
+          "url": "https://www.metropoliscinemas.it/eventi/salute-1905",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Mercoledì 23 Dicembre ore 18:00 (ANTEPRIMA)",
+            "Venerdì 25 Dicembre ore 18:25, 20:25, 22:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-23",
+              "times": [
+                "18:00"
+              ]
+            },
+            {
+              "date": "2026-12-25",
+              "times": [
+                "18:25",
+                "20:25",
+                "22:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Il gatto col cappello (the cat in the hat)",
+          "url": "https://www.metropoliscinemas.it/eventi/il-gatto-col-cappello-1915",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Giovedì 24 Dicembre ore 15:30"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-24",
+              "times": [
+                "15:30"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Jumanji: open world",
+          "url": "https://www.metropoliscinemas.it/eventi/jumanji-open-world-1869",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Venerdì 25 Dicembre ore 16:00, 19:25"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "16:00",
+                "19:25"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bentornati al sud",
+          "url": "https://www.metropoliscinemas.it/eventi/bentornati-al-sud-1912",
+          "poster_url": null,
+          "cast": null,
+          "release_date": null,
+          "running_time": null,
+          "synopsis": null,
+          "showtimes": [
+            "Venerdì 25 Dicembre ore 16:15, 18:30, 20:45"
+          ],
+          "shows": [
+            {
+              "date": "2026-12-25",
+              "times": [
+                "16:15",
+                "18:30",
+                "20:45"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
