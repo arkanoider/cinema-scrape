@@ -8,6 +8,7 @@ mod cinergia_conegliano;
 mod enrico_pizzuti;
 mod multi_astra;
 mod new_bev;
+mod officinema;
 mod porto_astra;
 mod rassegne_cristallo;
 mod rassegne_edera;
@@ -27,6 +28,7 @@ use clap::{Parser, ValueEnum};
 use enrico_pizzuti::EnricoPizzutiScraper;
 use multi_astra::MultiAstraScraper;
 use new_bev::NewBevScraper;
+use officinema::OfficinemaScraper;
 use porto_astra::PortoAstraScraper;
 use rassegne_cristallo::RassegneScraperCristallo;
 use rassegne_edera::RassegneScraperEdera;
@@ -40,6 +42,7 @@ use vista_theatre::VistaTheatreScraper;
 enum Feed {
     Multisala,
     Padova,
+    Belluno,
     Trieste,
     Rassegne,
     Berlinale,
@@ -279,6 +282,39 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         let padova_feed_path = padova_scraper.rss_filename();
         fs::write(&padova_feed_path, padova_rss_xml)?;
         println!("✓ Padova RSS feed saved to: {}", padova_feed_path);
+    }
+
+    // --- belluno ---
+    if feed_filter.is_none() || feed_filter.as_ref() == Some(&Feed::Belluno) {
+        const OFFICINEMA_NAME: &str = "Officinema Feltre";
+        let officinema_scraper = OfficinemaScraper::new();
+
+        println!("\n=== Fetching from Officinema Feltre ===\n");
+        let officinema_films = match officinema_scraper.fetch_films(&client).await {
+            Ok(films) => films,
+            Err(e) => {
+                eprintln!("Error fetching Officinema films: {e}");
+                Vec::new()
+            }
+        };
+        print_films(&officinema_films);
+
+        let belluno_rss_xml = generate_rss_merged(
+            "Film in programmazione in provincia di Belluno",
+            "https://www.officinema.it/",
+            "Programmazione Officinema Feltre.",
+            &[(OFFICINEMA_NAME, officinema_films.as_slice())],
+        )?;
+        export.upsert(data::cinema(
+            "officinema",
+            OFFICINEMA_NAME,
+            "Belluno",
+            &officinema_films,
+        ));
+
+        let belluno_feed_path = officinema_scraper.rss_filename();
+        fs::write(&belluno_feed_path, belluno_rss_xml)?;
+        println!("✓ Belluno RSS feed saved to: {}", belluno_feed_path);
     }
 
     // --- trieste ---
