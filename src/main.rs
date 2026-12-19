@@ -5,6 +5,7 @@ mod cinema_trieste_scraper;
 mod cinemazero;
 mod cineplex_moderno;
 mod cinergia_conegliano;
+mod lumiere;
 mod enrico_pizzuti;
 mod multi_astra;
 mod new_bev;
@@ -26,6 +27,7 @@ use cineplex_moderno::CineplexModernoScraper;
 use cinergia_conegliano::CinergiaConeglianoScraper;
 use clap::{Parser, ValueEnum};
 use enrico_pizzuti::EnricoPizzutiScraper;
+use lumiere::LumiereScraper;
 use multi_astra::MultiAstraScraper;
 use new_bev::NewBevScraper;
 use officinema::OfficinemaScraper;
@@ -288,6 +290,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     if feed_filter.is_none() || feed_filter.as_ref() == Some(&Feed::Belluno) {
         const OFFICINEMA_NAME: &str = "Officinema Feltre";
         const ITALIA_NAME: &str = "Cinema Italia Belluno";
+        const LUMIERE_NAME: &str = "Cinema Lumière Belluno";
         let officinema_scraper = OfficinemaScraper::new();
 
         println!("\n=== Fetching from Officinema Feltre ===\n");
@@ -310,15 +313,32 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             .unwrap_or_default();
         print_films(&italia_films);
 
+        println!("\n=== Fetching from Cinema Lumière Belluno ===\n");
+        let lumiere_films = match LumiereScraper::new().fetch_films(&client).await {
+            Ok(films) => films,
+            Err(e) => {
+                eprintln!("Error fetching Cinema Lumière films: {e}");
+                Vec::new()
+            }
+        };
+        print_films(&lumiere_films);
+
         let belluno_rss_xml = generate_rss_merged(
             "Film in programmazione in provincia di Belluno",
             "https://www.officinema.it/",
-            "Programmazione Officinema Feltre e Cinema Italia Belluno.",
+            "Programmazione Officinema Feltre, Cinema Italia Belluno e Cinema Lumière Belluno.",
             &[
                 (OFFICINEMA_NAME, officinema_films.as_slice()),
                 (ITALIA_NAME, italia_films.as_slice()),
+                (LUMIERE_NAME, lumiere_films.as_slice()),
             ],
         )?;
+        export.upsert(data::cinema(
+            "lumiere-belluno",
+            LUMIERE_NAME,
+            "Belluno",
+            &lumiere_films,
+        ));
         export.upsert(data::cinema(
             "italia-belluno",
             ITALIA_NAME,

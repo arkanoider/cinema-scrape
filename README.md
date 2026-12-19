@@ -25,7 +25,7 @@ So I built this. A simple scraper that monitors local cinemas -- the ones that s
 |------|---------|
 | **multisala.xml** | The Space Cinema (Silea), Cinema Multisala Edera, Cinema Multisala Manzoni, Cinergia Conegliano, Cinemazero Pordenone |
 | **padova.xml** | Cinema Rex Padova, Cinema Porto Astra, Multi Astra, Cineplex Moderno |
-| **belluno.xml** | Officinema Feltre, Cinema Italia Belluno |
+| **belluno.xml** | Officinema Feltre, Cinema Italia Belluno, Cinema Lumière Belluno |
 | **trieste.xml** | Cinema Ariston Trieste (La Cappella Underground) |
 | **rassegne.xml** | Rassegne from Cinema Cristallo Oderzo, Cinema Edera, Circolo Enrico Pizzuti |
 | **berlinale.xml** | Berlinale (Berlin International Film Festival) |
