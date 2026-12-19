@@ -7,6 +7,7 @@ mod cineplex_moderno;
 mod cinergia_conegliano;
 mod lumiere;
 mod enrico_pizzuti;
+mod metropolis;
 mod multi_astra;
 mod new_bev;
 mod officinema;
@@ -28,6 +29,7 @@ use cinergia_conegliano::CinergiaConeglianoScraper;
 use clap::{Parser, ValueEnum};
 use enrico_pizzuti::EnricoPizzutiScraper;
 use lumiere::LumiereScraper;
+use metropolis::MetropolisScraper;
 use multi_astra::MultiAstraScraper;
 use new_bev::NewBevScraper;
 use officinema::OfficinemaScraper;
@@ -45,6 +47,7 @@ enum Feed {
     Multisala,
     Padova,
     Belluno,
+    Vicenza,
     Trieste,
     Rassegne,
     Berlinale,
@@ -355,6 +358,39 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         let belluno_feed_path = officinema_scraper.rss_filename();
         fs::write(&belluno_feed_path, belluno_rss_xml)?;
         println!("✓ Belluno RSS feed saved to: {}", belluno_feed_path);
+    }
+
+    // --- vicenza ---
+    if feed_filter.is_none() || feed_filter.as_ref() == Some(&Feed::Vicenza) {
+        const METROPOLIS_NAME: &str = "Metropolis Bassano del Grappa";
+        let metropolis_scraper = MetropolisScraper::new();
+
+        println!("\n=== Fetching from Metropolis Cinemas Bassano ===\n");
+        let metropolis_films = match metropolis_scraper.fetch_films(&client).await {
+            Ok(films) => films,
+            Err(e) => {
+                eprintln!("Error fetching Metropolis films: {e}");
+                Vec::new()
+            }
+        };
+        print_films(&metropolis_films);
+
+        let vicenza_rss_xml = generate_rss_merged(
+            "Film in programmazione in provincia di Vicenza",
+            "https://www.metropoliscinemas.it/date-orari",
+            "Programmazione Metropolis Cinemas Bassano del Grappa.",
+            &[(METROPOLIS_NAME, metropolis_films.as_slice())],
+        )?;
+        export.upsert(data::cinema(
+            "metropolis",
+            METROPOLIS_NAME,
+            "Vicenza",
+            &metropolis_films,
+        ));
+
+        let vicenza_feed_path = metropolis_scraper.rss_filename();
+        fs::write(&vicenza_feed_path, vicenza_rss_xml)?;
+        println!("✓ Vicenza RSS feed saved to: {}", vicenza_feed_path);
     }
 
     // --- trieste ---
