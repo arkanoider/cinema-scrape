@@ -1,6 +1,7 @@
 //! Scraper for Cineplex Moderno Due Carrare Padova (18tickets platform).
 //! Listing: https://pv.cineplexmoderno.18tickets.it/  (#movie-list has film links)
 //! Film page: https://pv.cineplexmoderno.18tickets.it/film/64445
+//! Also used for Cinema Italia Belluno (https://italiabelluno.18tickets.it), same layout.
 
 use crate::{CinemaScraper, Film};
 use reqwest::{Client, header};

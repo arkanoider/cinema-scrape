@@ -287,6 +287,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     // --- belluno ---
     if feed_filter.is_none() || feed_filter.as_ref() == Some(&Feed::Belluno) {
         const OFFICINEMA_NAME: &str = "Officinema Feltre";
+        const ITALIA_NAME: &str = "Cinema Italia Belluno";
         let officinema_scraper = OfficinemaScraper::new();
 
         println!("\n=== Fetching from Officinema Feltre ===\n");
@@ -299,12 +300,31 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         };
         print_films(&officinema_films);
 
+        // Same 18tickets layout as Cineplex Moderno: that scraper works as is.
+        println!("\n=== Fetching from Cinema Italia Belluno ===\n");
+        let italia_scraper =
+            CineplexModernoScraper::new("https://italiabelluno.18tickets.it".to_string());
+        let italia_films = italia_scraper
+            .fetch_films(&client)
+            .await
+            .unwrap_or_default();
+        print_films(&italia_films);
+
         let belluno_rss_xml = generate_rss_merged(
             "Film in programmazione in provincia di Belluno",
             "https://www.officinema.it/",
-            "Programmazione Officinema Feltre.",
-            &[(OFFICINEMA_NAME, officinema_films.as_slice())],
+            "Programmazione Officinema Feltre e Cinema Italia Belluno.",
+            &[
+                (OFFICINEMA_NAME, officinema_films.as_slice()),
+                (ITALIA_NAME, italia_films.as_slice()),
+            ],
         )?;
+        export.upsert(data::cinema(
+            "italia-belluno",
+            ITALIA_NAME,
+            "Belluno",
+            &italia_films,
+        ));
         export.upsert(data::cinema(
             "officinema",
             OFFICINEMA_NAME,
